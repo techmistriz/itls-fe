@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { venueImages } from "@/src/data/venue.data";
 import { useLightbox } from "@/src/hooks/useLightbox";
@@ -8,6 +9,65 @@ export default function VenueGallery() {
   const { selectedIndex, open, close, next, previous } = useLightbox(
     venueImages.length,
   );
+
+  const [isFullscreen, setIsFullscreen] = useState(false);
+  const [isZoomed, setIsZoomed] = useState(false);
+  const lightboxRef = useRef<HTMLDivElement>(null);
+
+  const currentImage =
+    selectedIndex !== null ? venueImages[selectedIndex] : null;
+
+  const handleShare = async () => {
+    if (!currentImage) return;
+
+    const imageUrl = `${window.location.origin}${currentImage.src}`;
+
+    try {
+      if (navigator.share) {
+        await navigator.share({
+          title: currentImage.alt,
+          url: imageUrl,
+        });
+      } else {
+        await navigator.clipboard.writeText(imageUrl);
+        alert("Image link copied to clipboard!");
+      }
+    } catch (error) {
+      if ((error as Error).name !== "AbortError") {
+        console.error("Unable to share image:", error);
+      }
+    }
+  };
+
+  const toggleFullscreen = async () => {
+    try {
+      if (!document.fullscreenElement) {
+        await lightboxRef.current?.requestFullscreen();
+      } else {
+        await document.exitFullscreen();
+      }
+    } catch (error) {
+      console.error("Fullscreen error:", error);
+    }
+  };
+
+  useEffect(() => {
+    const handleFullscreenChange = () => {
+      setIsFullscreen(document.fullscreenElement === lightboxRef.current);
+    };
+
+    document.addEventListener("fullscreenchange", handleFullscreenChange);
+
+    return () => {
+      document.removeEventListener("fullscreenchange", handleFullscreenChange);
+    };
+  }, []);
+
+  useEffect(() => {
+    if (selectedIndex === null && document.fullscreenElement) {
+      document.exitFullscreen().catch(() => {});
+    }
+  }, [selectedIndex]);
 
   return (
     <>
@@ -65,24 +125,88 @@ export default function VenueGallery() {
         </div>
       </section>
 
-      {selectedIndex !== null && (
+      {selectedIndex !== null && currentImage && (
         <div
-          className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/85 px-4"
+          ref={lightboxRef}
+          className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/90 px-4"
           onClick={close}
         >
+          {/* Top-right controls */}
+
+          {/* Top-right controls */}
+          <div className="absolute right-5 top-5 z-[10000] flex items-center gap-5 text-white">
+            {/* Fullscreen */}
+            <button
+              type="button"
+              onClick={(e) => {
+                e.stopPropagation();
+                toggleFullscreen();
+              }}
+              aria-label="Toggle fullscreen"
+              title={isFullscreen ? "Exit fullscreen" : "Fullscreen"}
+              className="transition-opacity hover:opacity-70"
+            >
+              <i
+                className={`fa-solid ${
+                  isFullscreen ? "fa-compress" : "fa-expand"
+                } text-xl`}
+              />
+            </button>
+
+            {/* Zoom */}
+            <button
+              type="button"
+              onClick={(e) => {
+                e.stopPropagation();
+                setIsZoomed((prev) => !prev);
+              }}
+              aria-label="Zoom image"
+              title={isZoomed ? "Zoom out" : "Zoom in"}
+              className="transition-opacity hover:opacity-70"
+            >
+              <i
+                className={`fa-solid ${
+                  isZoomed
+                    ? "fa-magnifying-glass-minus"
+                    : "fa-magnifying-glass-plus"
+                } text-xl`}
+              />
+            </button>
+
+            {/* Share */}
+            <button
+              type="button"
+              onClick={(e) => {
+                e.stopPropagation();
+                handleShare();
+              }}
+              aria-label="Share image"
+              title="Share"
+              className="transition-opacity hover:opacity-70"
+            >
+              <i className="fa-solid fa-share text-xl" />
+            </button>
+
+            {/* Close */}
+            <button
+              type="button"
+              onClick={(e) => {
+                e.stopPropagation();
+                close();
+              }}
+              aria-label="Close"
+              title="Close"
+              className="transition-opacity hover:opacity-70"
+            >
+              <i className="fa-solid fa-xmark text-2xl" />
+            </button>
+          </div>
+
           <div
             className="relative flex h-[80vh] w-full max-w-6xl items-center justify-center"
             onClick={(e) => e.stopPropagation()}
           >
-            <button
-              type="button"
-              onClick={close}
-              className="absolute right-0 top-[-45px] z-30 flex h-10 w-10 items-center justify-center rounded-full bg-white text-2xl text-gray-800 transition hover:bg-gray-200 md:right-0 md:top-[-5px]"
-              aria-label="Close"
-            >
-              ×
-            </button>
-
+            {/* Previous */}
             <button
               type="button"
               onClick={previous}
@@ -101,17 +225,23 @@ export default function VenueGallery() {
               </svg>
             </button>
 
+            {/* Image */}
             <div className="relative h-full w-full">
               <Image
-                src={venueImages[selectedIndex].src}
-                alt={venueImages[selectedIndex].alt}
+                src={currentImage.src}
+                alt={currentImage.alt}
                 fill
                 sizes="100vw"
                 priority
-                className="object-contain"
+                className={`object-contain transition-transform duration-300 ${
+                  isZoomed
+                    ? "scale-150 cursor-zoom-out"
+                    : "scale-100 cursor-zoom-in"
+                }`}
               />
             </div>
 
+            {/* Next */}
             <button
               type="button"
               onClick={next}

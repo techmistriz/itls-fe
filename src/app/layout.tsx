@@ -8,52 +8,49 @@ import SiteLoader from "../components/layout/SiteLoader";
 import { Toaster } from "react-hot-toast";
 import type { Metadata } from "next";
 
-const siteUrl = "https://rcls.in";
+const siteUrl = "https://www.plcs.co.in";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
 
-  title: "The Lex Witness 12th Annual Real Estate & Construction Legal Summit",
+  title: "The Lex Witness 12th Annual Pharma Legal & Compliance Summit 2026",
 
   description:
-    "Limited Seats Left! Register Now. 12th Annual Real Estate & Construction Legal Summit, 23rd May 2026, New Delhi.",
-
-  robots: {
-    index: true,
-    follow: true,
-  },
+    "Pharma Legal & Compliance Summit (PLCS) brings together pharmaceutical industry leaders, legal experts and compliance professionals.",
 
   alternates: {
-    canonical: "/",
+    canonical: siteUrl,
   },
 
   openGraph: {
-    type: "website",
-    locale: "en_US",
-    url: siteUrl,
-    siteName: "The Lex Witness Summit",
-    title:
-      "The Lex Witness 12th Annual Real Estate & Construction Legal Summit",
+    title: "The Lex Witness 12th Annual Pharma Legal & Compliance Summit 2026",
     description:
-      "Limited Seats Left! Register Now. Join the annual Real Estate & Construction Legal Summit.",
-
+      "Join industry leaders, legal experts and compliance professionals at the Pharma Legal & Compliance Summit 2026.",
+    url: siteUrl,
+    siteName: "Pharma Legal & Compliance Summit",
     images: [
       {
-        url: "/og-image.jpeg",
-        width: 1200,
-        height: 630,
-        alt: "The Lex Witness Summit",
+        url: "/PLCS26-LOGO.jpg",
+        width: 1536,
+        height: 1088,
+        alt: "The Lex Witness 12th Annual Pharma Legal & Compliance Summit 2026",
       },
     ],
+    locale: "en_IN",
+    type: "website",
   },
 
   twitter: {
     card: "summary_large_image",
-    title:
-      "The Lex Witness 12th Annual Real Estate & Construction Legal Summit",
+    title: "The Lex Witness 12th Annual Pharma Legal & Compliance Summit 2026",
     description:
-      "Join the Lex Witness Annual Real Estate & Construction Legal Summit.",
-    images: ["/og-image.jpeg"],
+      "The Lex Witness 12th Annual Pharma Legal & Compliance Summit 2026 – Legal, regulatory and compliance insights for the pharmaceutical industry.",
+    images: ["/PLCS26-LOGO.jpg"],
+  },
+
+  robots: {
+    index: true,
+    follow: true,
   },
 };
 

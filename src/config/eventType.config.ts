@@ -1,1 +1,1 @@
-export const APP_EVENT_TYPE = 3;
+export const APP_EVENT_TYPE = 2;

@@ -61,7 +61,7 @@ export default function Speakers() {
             Confirmed Speakers
           </p>
 
-          <h2 className="text-[34px] font-extrabold leading-[1.15] text-[#566e99] sm:text-[40px] lg:text-[45px] font-poppins">
+          <h2 className="text-[34px] font-extrabold leading-[1.15] text-[#008DD2] sm:text-[40px] lg:text-[45px] font-poppins">
             Meet Our Mighty Speakers
           </h2>
 
@@ -76,14 +76,16 @@ export default function Speakers() {
           ) : speakers.length === 0 ? (
             <p className="text-center">No speakers available.</p>
           ) : (
-            <>
-              {/* First Speaker - Centered */}
-              <div className="mb-[55px] flex justify-center">
-                <div className="flex flex-col items-center text-center">
+            <div className="grid grid-cols-1 gap-y-[55px] sm:grid-cols-2 sm:gap-x-8 lg:grid-cols-4 lg:gap-x-[45px] lg:gap-y-[62px]">
+              {speakers.map((speaker) => (
+                <div
+                  key={speaker.id}
+                  className="flex flex-col items-center text-center"
+                >
                   <div className="group relative h-[158px] w-[158px] overflow-hidden rounded-full sm:h-[160px] sm:w-[160px] lg:h-[200px] lg:w-[200px]">
                     <Image
-                      src={getSpeakerImageUrl(speakers[0].image)}
-                      alt={speakers[0].name}
+                      src={getSpeakerImageUrl(speaker.image)}
+                      alt={speaker.name}
                       fill
                       sizes="200px"
                       className="object-cover"
@@ -91,10 +93,10 @@ export default function Speakers() {
 
                     <div className="absolute inset-0 flex items-center justify-center rounded-full bg-[#5dbf7c]/80 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
                       <a
-                        href={speakers[0].linkedin_url}
+                        href={speaker.linkedin_url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        aria-label={`${speakers[0].name} LinkedIn`}
+                        aria-label={`${speaker.name} LinkedIn`}
                         className="text-white transition-transform duration-300 group-hover:scale-110"
                       >
                         <i className="fa-brands fa-linkedin-in text-[32px]" />
@@ -102,63 +104,19 @@ export default function Speakers() {
                     </div>
                   </div>
 
-                  <h3 className="mt-5 font-poppins text-[20px] font-semibold leading-[1.2] text-[#C62027]">
-                    {speakers[0].name}
+                  <h3 className="mt-5 font-poppins text-[20px] font-semibold leading-[1.2] text-[#008DD2]">
+                    {speaker.name}
                   </h3>
+
                   <p
-                    className="mt-[7px] max-w-[360px] text-[14px] font-semibold leading-[1.55] text-[#4b4b4b] sm:text-[15px] [&_span]:block [&_span]:text-[#C62027] "
+                    className="mt-[7px] max-w-[360px] text-[14px] font-medium leading-[1.55] text-[#4b4b4b] sm:text-[15px] [&_span]:block [&_span]:text-[#C62027]"
                     dangerouslySetInnerHTML={{
-                      __html: speakers[0].designation,
+                      __html: speaker.designation,
                     }}
                   />
                 </div>
-              </div>
-
-              {/* Remaining Speakers - Existing Grid */}
-              {speakers.length > 1 && (
-                <div className="grid grid-cols-1 gap-y-[55px] sm:grid-cols-2 sm:gap-x-8 lg:grid-cols-4 lg:gap-x-[45px] lg:gap-y-[62px]">
-                  {speakers.slice(1).map((speaker) => (
-                    <div
-                      key={speaker.id}
-                      className="flex flex-col items-center text-center"
-                    >
-                      <div className="group relative h-[158px] w-[158px] overflow-hidden rounded-full sm:h-[160px] sm:w-[160px] lg:h-[200px] lg:w-[200px]">
-                        <Image
-                          src={getSpeakerImageUrl(speaker.image)}
-                          alt={speaker.name}
-                          fill
-                          sizes="160px"
-                          className="object-cover"
-                        />
-
-                        <div className="absolute inset-0 flex items-center justify-center rounded-full bg-[#5dbf7c]/80 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-                          <a
-                            href={speaker.linkedin_url}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            aria-label={`${speaker.name} LinkedIn`}
-                            className="text-white transition-transform duration-300 group-hover:scale-110"
-                          >
-                            <i className="fa-brands fa-linkedin-in text-[32px]" />
-                          </a>
-                        </div>
-                      </div>
-
-                      <h3 className="mt-5 font-poppins text-[20px] font-semibold leading-[1.2] text-[#C62027]">
-                        {speaker.name}
-                      </h3>
-
-                      <p
-                        className="mt-[7px] max-w-[360px] text-[14px] font-medium leading-[1.55] text-[#4b4b4b] sm:text-[15px] [&_span]:block [&_span]:text-[#C62027]"
-                        dangerouslySetInnerHTML={{
-                          __html: speaker.designation,
-                        }}
-                      />
-                    </div>
-                  ))}
-                </div>
-              )}
-            </>
+              ))}
+            </div>
           )}
         </div>
       </div>

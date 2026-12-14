@@ -54,11 +54,13 @@ export default function ContactCTA() {
     <section className="relative min-h-[440px] w-full overflow-hidden">
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: "url('/images/count_down_timer_bg.jpg')" }}
+        style={{
+          backgroundImage: "url('/Block-Your-Seat-Now.JPG-scaled.jpeg')",
+        }}
       />
 
       {/* Overlay (same as original: #00609CED + multiply) */}
-      <div className="absolute inset-0 bg-[#00609CED] mix-blend-multiply" />
+      <div className="absolute inset-0 bg-[#D90A2C78] mix-blend-multiply" />
 
       <div className="relative z-10 flex min-h-[440px] items-center justify-center px-5 py-[100px]">
         <div className="mx-auto w-full max-w-[1050px] text-center text-white">
@@ -71,11 +73,10 @@ export default function ContactCTA() {
           </h2>
 
           <p className="mx-auto mt-[35px] max-w-[1100px] text-[20px] font-medium leading-[1.65] text-white sm:text-[16px] lg:text-[20px]">
-            Whether you&apos;re a legal advisor specializing in the nuances of
-            BFSI regulations, or you&apos;re at the helm of legal, risk,
-            compliance, and data privacy for corporations within banking,
-            financial services, insurance, or fintech, this summit promises
-            invaluable insights and networking opportunities.
+            Whether you are a legal advisor to various corporates in the
+            healthcare, pharma, med-tech domain or you are heading legal, risk,
+            compliance, data protection mandates, this summit has a lot to
+            offer.
           </p>
           <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-5 uppercase">
             {/* Register / Summit Gallery */}

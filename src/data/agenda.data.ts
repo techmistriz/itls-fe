@@ -1,7 +1,7 @@
 export const agendaContent = {
-  subtitle: "Power Packed & Brain Storming Discussions.",
+  subtitle: "Power Packed & Scintillating Discussions.",
   title: "Panel Discussions, Focussed ",
-  titleSecondLine: "Presentation, Veteran Talks & More",
+  titleSecondLine: "Presentation & Veteran Talks",
   fallbackEventTitle: "REAL ESTATE & CONSTRUCTION LEGAL SUMMIT",
 };
 

@@ -6,14 +6,35 @@ import MouseParallax from "../ui/MouseParallax";
 import { useEvents } from "@/src/hooks/useEvents";
 import { EVENT_CONFIG } from "@/src/config/event";
 import Link from "next/link";
+import { formatDateWithOrdinal } from "@/src/utils/date";
 
-const BANNER_BG = "#005C99";
-const BANNER_LOGO = "/RCLS-Logo-2026.jpg";
+const BANNER_BG = "#008DD2";
+const BANNER_LOGO = "/PLCS26-LOGO.jpg";
 
 export default function Banner() {
   const { events, loading } = useEvents();
 
   const event = events?.[0];
+
+  const getText = (value: unknown): string => {
+    if (typeof value === "string") return value;
+    if (typeof value === "number") return String(value);
+
+    if (value && typeof value === "object") {
+      const item = value as Record<string, unknown>;
+
+      if (typeof item.name === "string") return item.name;
+      if (typeof item.title === "string") return item.title;
+      if (typeof item.address === "string") return item.address;
+    }
+
+    return "";
+  };
+
+  const venue = getText(event?.venue);
+  const city = getText(event?.city);
+
+  const location = [venue, city].filter(Boolean).join(", ").toUpperCase();
 
   const handleNavigationClick = (
     event: React.MouseEvent<HTMLAnchorElement>,
@@ -45,15 +66,15 @@ export default function Banner() {
   };
 
   const buttonClass =
-    "group inline-flex h-[54px] w-full max-w-[200px] items-center justify-center gap-2 rounded-[6px] border border-transparent bg-[#CCA300] px-3 font-archivo text-[14px] font-bold uppercase text-white shadow-sm transition-all duration-300 hover:border-[#CCA300] hover:bg-white hover:text-[#CCA300] hover:shadow-lg sm:h-[60px] sm:w-auto sm:max-w-none sm:px-6 sm:text-[14px]";
+    "group inline-flex h-[54px] w-full max-w-[200px] items-center justify-center gap-2 rounded-[6px] border border-transparent bg-[#c9060a] px-3 font-archivo text-[14px] font-bold uppercase text-white shadow-sm transition-all duration-300 hover:border-[#c9060a] hover:bg-white hover:text-[#c9060a] hover:shadow-lg sm:h-[60px] sm:w-auto sm:max-w-none sm:px-6 sm:text-[14px]";
 
   return (
     <section
       style={{ backgroundColor: BANNER_BG }}
-      className="relative mt-[88px] flex min-h-[560px] w-full items-center justify-center overflow-hidden max-lg:min-h-[540px] max-md:min-h-[600px] max-md:py-[40px] max-sm:min-h-[620px] max-sm:py-[32px]"
+      className="relative mt-[54px] flex min-h-[664px] w-full items-center justify-center overflow-hidden max-lg:min-h-[620px] max-md:min-h-[680px] max-md:py-[60px] max-sm:min-h-[700px] max-sm:py-[50px]"
     >
       {/* Circle */}
-      <div className="absolute left-[12.3%] top-[-1%] z-[1] h-[218px] w-[218px] overflow-hidden rounded-full opacity-[0.6] min-[768px]:max-[1499px]:left-[9.3%] max-lg:top-[5%] max-md:left-[40px] max-md:top-[4%] max-md:h-[150px] max-md:w-[150px] max-sm:left-[-55px] max-sm:top-[3%] max-sm:h-[130px] max-sm:w-[130px]">
+      <div className="absolute left-[12.3%] top-[6%] z-[1] h-[218px] w-[218px] overflow-hidden rounded-full opacity-[0.6] min-[768px]:max-[1499px]:left-[9.3%] max-lg:top-[5%] max-md:left-[40px] max-md:top-[4%] max-md:h-[150px] max-md:w-[150px] max-sm:left-[-55px] max-sm:top-[3%] max-sm:h-[130px] max-sm:w-[130px]">
         <Image
           src="/images/red-circle-shape.png"
           alt=""
@@ -61,10 +82,10 @@ export default function Banner() {
           className="object-cover"
         />
 
-        {/* Gradient overlay */}
         <div className="absolute inset-0 bg-gradient-to-br from-[#e05540] via-[#8F4A9F]/90 to-[#005C99]/80" />
       </div>
 
+      {/* Mouse Parallax */}
       <MouseParallax
         strength={30}
         className="absolute left-[13.4%] top-[38%] z-[2] text-[48px] font-light text-white/20 max-lg:left-[8%] max-lg:top-[45%] max-md:left-[5%] max-md:top-[42%] max-md:text-[30px] max-sm:left-[4%] max-sm:top-[39%] max-sm:text-[26px]"
@@ -72,7 +93,7 @@ export default function Banner() {
         ×
       </MouseParallax>
 
-      {/* Pulsing Circle (right side, above triangle) */}
+      {/* Pulsing Circle */}
       <div className="absolute right-[18%] top-[28%] z-[2] h-[22px] w-[22px] opacity-60 max-lg:right-[6%] max-lg:top-[14%] max-lg:h-[64px] max-lg:w-[64px] max-md:right-[4%] max-md:top-[10%] max-md:h-[48px] max-md:w-[48px] max-sm:right-[2%] max-sm:top-[8%] max-sm:h-[40px] max-sm:w-[40px]">
         <div className="animate-circle-breathe relative h-full w-full">
           <Image
@@ -105,72 +126,87 @@ export default function Banner() {
         </svg>
       </div>
 
-      {/* Content */}
-
-      {/* Content */}
-      <div className="relative z-10 mx-auto flex w-full max-w-[1170px] flex-col items-center justify-center px-2 text-center max-md:px-3">
-        {/* Main logo */}
-        <div className="flex w-full shrink-0 items-center justify-center">
+      {/* Main Content */}
+      <div className="relative z-10 mx-auto   flex w-full max-w-[1170px] flex-col items-center px-2  text-center max-md:px-3 max-sm:px-3">
+        {/* Main Logo */}
+        <div className="mb-6 flex h-[260px] w-full shrink-0 items-center justify-center max-md:mb-5 max-md:h-[230px] max-sm:h-[210px]">
           <Image
             src={BANNER_LOGO}
-            alt={
-              event?.title ||
-              "Real Estate & Construction Legal Summit 2026 - 12th Annual Edition"
-            }
-            width={1898}
-            height={1052}
+            alt={event?.title || "Pharma Legal & Compliance Summit 2026"}
+            width={1536}
+            height={1088}
             priority
-            className="h-auto w-[685px] max-w-full max-lg:w-[520px] max-md:w-[400px] max-sm:w-[320px]"
+            className="h-auto w-[342px] max-w-full rounded-b-3xl"
           />
         </div>
-
-        {/* Description */}
-        {!EVENT_CONFIG.registrationOpen && (
-          <div className="mt-2 flex min-h-[58px] w-full items-center justify-center max-sm:mb-4">
+        {/* Dynamic Content - Fixed Height */}
+        <div className="flex min-h-[330px] w-full shrink-0 flex-col items-center">
+          {/* Title */}
+          <div className="flex h-[106px] w-full shrink-0 items-center justify-center sm:mt-4 max-md:mt-8 max-sm:mb-8">
             {!loading && event && (
-              <p className="max-w-[720px] font-archivo text-[16px] font-normal leading-[1.65] text-white max-md:max-w-[650px] max-md:text-[15px] max-sm:max-w-[340px] max-sm:text-[16px] max-sm:leading-[1.7]">
-                The 2026 Edition was a massive success and we now look forward
-                to the 2027 Edition.
-                <br />
-                In case you wish to participate in the future editions, please
-                get in touch with us.
+              <h1 className=" max-w-295 font-poppins text-[48px] font-extrabold leading-[1.18] tracking-[-1px] text-white max-lg:text-[42px] max-md:max-w-175 max-md:text-[36px] max-md:leading-[1.2] max-md:tracking-[-0.5px] max-sm:max-w-full max-sm:text-[36px] max-sm:leading-[1.2] max-sm:tracking-[-0.3px] ">
+                {event.title}
+              </h1>
+            )}
+          </div>
+
+          {/* Date + Venue */}
+          <div className="flex h-auto min-h-[62px] w-full shrink-0 items-center justify-center max-sm:mb-4">
+            {!loading && event && (
+              <p className=" mt-8 font-poppins text-[24px] font-medium uppercase leading-[39px] text-white max-lg:mt-7 max-lg:text-[21px] max-md:mt-6 max-md:max-w-[650px] max-md:text-[19px] max-md:leading-[1.35] max-sm:mt-5 max-sm:max-w-[330px] max-sm:text-[18px] max-sm:leading-[1.5] ">
+                {event.date ? formatDateWithOrdinal(event.date) : ""},{" "}
+                {location}
               </p>
             )}
           </div>
-        )}
 
-        {/* CTA Buttons */}
-        <div className="mt-8 flex w-full flex-col items-center justify-center gap-3 px-2 sm:flex-row sm:flex-wrap sm:gap-4 sm:px-0">
-          {!loading && event && EVENT_CONFIG.registrationOpen && (
-            <>
-              <Link
-                href="/#delegate-plans"
-                onClick={(e) => handleNavigationClick(e, "/#delegate-plans")}
-                className={buttonClass}
-              >
-                <span>Register Now</span>
-              </Link>
-
-              <Link
-                href="/#agenda"
-                onClick={(e) => handleNavigationClick(e, "/#agenda")}
-                className={buttonClass}
-              >
-                <span>Agenda</span>
-              </Link>
-            </>
+          {/* Description */}
+          {!EVENT_CONFIG.registrationOpen && (
+            <div className="flex h-auto min-h-[100px] w-full shrink-0 items-center justify-center max-sm:mb-4">
+              {!loading && event && (
+                <p className="mt-12 max-w-[720px] font-archivo text-[16px] font-normal leading-[1.65] text-white max-lg:mt-10 max-md:mt-8 max-md:max-w-[650px] max-md:text-[15px] max-sm:mt-7 max-sm:max-w-[340px] max-sm:text-[16px] max-sm:leading-[1.7]">
+                  The 2026 Edition was a massive success and we now look forward
+                  to the 2027 Edition.
+                  <br />
+                  In case you wish to participate in the future editions, please
+                  get in touch with us.
+                </p>
+              )}
+            </div>
           )}
 
-          {/* Always visible */}
-          <Link href="/contact" className={buttonClass}>
-            <span>Contact Us</span>
-          </Link>
-        </div>
+          {/* CTA Buttons */}
+          <div className="mt-8 flex w-full flex-col items-center justify-center gap-3 px-2 max-sm:mt-6 sm:flex-row sm:flex-wrap sm:gap-4 sm:px-0">
+            {!loading && event && EVENT_CONFIG.registrationOpen && (
+              <>
+                <Link
+                  href="/#delegate-plans"
+                  onClick={(e) => handleNavigationClick(e, "/#delegate-plans")}
+                  className={buttonClass}
+                >
+                  <span>Register Now</span>
+                </Link>
 
-        {/* Dots */}
-        <div className="dots-group mt-4 hidden translate-x-[8px] sm:translate-x-[12px] md:block md:translate-x-[55px]">
-          <DotsRow className="mt-4 max-md:mt-3 max-sm:mt-6" />
-          <DotsRow className="mt-3 max-sm:mt-2" />
+                <Link
+                  href="/#agenda"
+                  onClick={(e) => handleNavigationClick(e, "/#agenda")}
+                  className={buttonClass}
+                >
+                  <span>Agenda</span>
+                </Link>
+              </>
+            )}
+
+            <Link href="/contact" className={buttonClass}>
+              <span>Contact Us</span>
+            </Link>
+          </div>
+
+          {/* Dots */}
+          <div className="dots-group mt-4 hidden translate-x-[8px] sm:translate-x-[12px] md:block md:translate-x-[55px]">
+            <DotsRow className="mt-4 max-md:mt-3 max-sm:mt-6" />
+            <DotsRow className="mt-3 max-sm:mt-2" />
+          </div>
         </div>
       </div>
     </section>

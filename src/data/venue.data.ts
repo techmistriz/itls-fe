@@ -1,15 +1,15 @@
 import type { VenueImage, VenueInfo } from "@/src/types";
 
 export const venueImages: VenueImage[] = [
-  { src: "/le_meridien.jpg", alt: "Le Meridien, New Delhi Venue" },
-  { src: "/le-meridien.jpeg", alt: "Le Meridien, New Delhi" },
+  { src: "/Taj-Santacruz-2.jpg", alt: "Taj Santacruz, Mumbai Venue" },
+  { src: "/Taj-Santacruz-scaled.jpg", alt: "Taj Santacruz, Mumbai" },
 ];
 
 export const venueInfo: VenueInfo = {
-  name: "Le Meridien, New Delhi",
-  address: "Windsor Pl, Connaught Place, New Delhi - 110001",
+  name: "Taj Santacruz, Mumbai",
+  address: "Santacruz East, Mumbai, Maharashtra 400099",
   mapsEmbedUrl:
-    "https://www.google.com/maps?q=Le+Meridien+New+Delhi,+Windsor+Place,+Connaught+Place,+New+Delhi&output=embed",
+    "https://www.google.com/maps?q=Taj+Santacruz,+Mumbai,+Santacruz+East,+Mumbai,+Maharashtra+400099&output=embed",
   directionsUrl:
-    "https://www.google.com/maps/dir/?api=1&destination=Le+Meridien+New+Delhi,+Windsor+Place,+Connaught+Place,+New+Delhi",
+    "https://www.google.com/maps/dir/?api=1&destination=Taj+Santacruz,+Mumbai,+Santacruz+East,+Mumbai,+Maharashtra+400099",
 };
