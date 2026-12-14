@@ -73,16 +73,27 @@ export default function Banner() {
       style={{ backgroundColor: BANNER_BG }}
       className="relative mt-[78px] flex min-h-[664px] w-full items-center justify-center overflow-hidden max-lg:min-h-[620px] max-md:min-h-[680px] max-md:py-[60px] max-sm:min-h-[700px] max-sm:py-[50px]"
     >
+      {/* Corner Blob */}
+      <svg
+        aria-hidden="true"
+        viewBox="0 0 312 300"
+        xmlns="http://www.w3.org/2000/svg"
+        className="pointer-events-none absolute left-0 top-0 z-[2] h-auto w-[312px] min-[768px]:max-[1499px]:w-[260px] max-lg:w-[220px] max-md:hidden"
+      >
+        <path
+          d="M0,0 H312 C285,45 230,78 180,80 C140,82 108,95 108,140 C108,210 70,290 0,300 Z"
+          fill="white"
+          fillOpacity="0.05"
+        />
+      </svg>
       {/* Circle */}
-      <div className="absolute left-[12.3%] top-[6%] z-[1] h-[218px] w-[218px] overflow-hidden rounded-full opacity-[0.6] min-[768px]:max-[1499px]:left-[9.3%] max-lg:top-[5%] max-md:left-[40px] max-md:top-[4%] max-md:h-[150px] max-md:w-[150px] max-sm:left-[-55px] max-sm:top-[3%] max-sm:h-[130px] max-sm:w-[130px]">
+      <div className="absolute left-[12.3%] top-[2%] z-[1] h-[218px] w-[218px] overflow-hidden rounded-full opacity-[0.6] min-[768px]:max-[1499px]:left-[9.3%] max-lg:top-[5%] max-md:left-[40px] max-md:top-[4%] max-md:h-[150px] max-md:w-[150px] max-sm:left-[-55px] max-sm:top-[3%] max-sm:h-[130px] max-sm:w-[130px]">
         <Image
           src="/images/red-circle-shape.png"
           alt=""
           fill
           className="object-cover"
         />
-
-        <div className="absolute inset-0 bg-gradient-to-br from-[#e05540] via-[#8F4A9F]/90 to-[#005C99]/80" />
       </div>
 
       {/* Mouse Parallax */}
