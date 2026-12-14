@@ -198,7 +198,7 @@ export default function ShowCaseForm() {
             <button
               type="submit"
               disabled={isSubmitting}
-              className="!mt-7 flex h-[60px] w-full cursor-pointer items-center justify-center rounded-[10px] bg-[#f26b0f] text-[20px] font-bold text-white shadow-[0_10px_22px_-10px_rgba(242,107,15,0.8)] transition-all duration-300 hover:brightness-105 disabled:cursor-not-allowed disabled:opacity-60 font-poppins"
+              className="!mt-7 flex h-[60px] w-full cursor-pointer items-center justify-center rounded-[10px] bg-[#c62027] text-[20px] font-bold text-white shadow-[0_10px_22px_-10px_rgba(242,107,15,0.8)] transition-all duration-300 hover:brightness-105 disabled:cursor-not-allowed disabled:opacity-60 font-poppins"
             >
               {isSubmitting ? "Submitting..." : "Submit Interest"}
             </button>
