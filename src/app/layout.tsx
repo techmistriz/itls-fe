@@ -8,49 +8,57 @@ import SiteLoader from "../components/layout/SiteLoader";
 import { Toaster } from "react-hot-toast";
 import type { Metadata } from "next";
 
-const siteUrl = "https://www.plcs.co.in";
+const siteUrl = "https://www.maels.in";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
 
-  title: "The Lex Witness 12th Annual Pharma Legal & Compliance Summit 2026",
+  title:
+    "The Lex Witness 11th Annual Media, Advertising & Entertainment Legal Summit 2026",
 
-  description:
-    "Pharma Legal & Compliance Summit (PLCS) brings together pharmaceutical industry leaders, legal experts and compliance professionals.",
+  description: "8th October 2026, Taj Santacruz, Mumbai",
 
   alternates: {
     canonical: siteUrl,
   },
 
   openGraph: {
-    title: "The Lex Witness 12th Annual Pharma Legal & Compliance Summit 2026",
-    description:
-      "Join industry leaders, legal experts and compliance professionals at the Pharma Legal & Compliance Summit 2026.",
+    title:
+      "The Lex Witness 11th Annual Media, Advertising & Entertainment Legal Summit 2026",
+    description: "8th October 2026, Taj Santacruz, Mumbai",
     url: siteUrl,
-    siteName: "Pharma Legal & Compliance Summit",
+    siteName:
+      "The Lex Witness 11th Annual Media, Advertising and Entertainment Legal Summit",
+    locale: "en_US",
+    type: "website",
     images: [
       {
-        url: "/PLCS26-LOGO.jpg",
-        width: 1536,
-        height: 1088,
-        alt: "The Lex Witness 12th Annual Pharma Legal & Compliance Summit 2026",
+        url: "https://www.maels.in/wp-content/uploads/2026/08/LW-Brand.jpeg",
+        width: 300,
+        height: 300,
+        alt: "The Lex Witness 11th Annual Media, Advertising & Entertainment Legal Summit 2026",
       },
     ],
-    locale: "en_IN",
-    type: "website",
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "The Lex Witness 12th Annual Pharma Legal & Compliance Summit 2026",
-    description:
-      "The Lex Witness 12th Annual Pharma Legal & Compliance Summit 2026 – Legal, regulatory and compliance insights for the pharmaceutical industry.",
-    images: ["/PLCS26-LOGO.jpg"],
+    title:
+      "The Lex Witness 11th Annual Media, Advertising & Entertainment Legal Summit 2026",
+    description: "8th October 2026, Taj Santacruz, Mumbai",
+    images: ["https://www.maels.in/wp-content/uploads/2026/08/LW-Brand.jpeg"],
   },
 
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
   },
 };
 
