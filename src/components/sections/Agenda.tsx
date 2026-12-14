@@ -121,7 +121,7 @@ export default function Agenda() {
                         toggleItem(index);
                       }
                     }}
-                    className="group flex w-full cursor-pointer items-start gap-2.5 px-3 py-[15px] text-left transition-colors duration-200 hover:bg-gray-100 sm:gap-6 sm:px-8 sm:py-[19px] lg:gap-13 lg:px-12"
+                    className="group flex w-full cursor-pointer items-start gap-2.5 px-3 py-[15px] text-left transition-colors duration-200 hover:bg-gray-100 sm:gap-6 sm:px-8 sm:py-[19px] lg:gap-10 lg:px-10"
                   >
                     {/* Time */}
                     <span className="w-[68px] shrink-0 pt-0.5 font-poppins text-[12px] font-semibold leading-[1.4] text-[#333] sm:w-[125px] sm:text-[20px] lg:w-[165px] lg:text-[23px]">

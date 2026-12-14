@@ -71,7 +71,7 @@ export default function Banner() {
   return (
     <section
       style={{ backgroundColor: BANNER_BG }}
-      className="relative mt-[54px] flex min-h-[664px] w-full items-center justify-center overflow-hidden max-lg:min-h-[620px] max-md:min-h-[680px] max-md:py-[60px] max-sm:min-h-[700px] max-sm:py-[50px]"
+      className="relative mt-[78px] flex min-h-[664px] w-full items-center justify-center overflow-hidden max-lg:min-h-[620px] max-md:min-h-[680px] max-md:py-[60px] max-sm:min-h-[700px] max-sm:py-[50px]"
     >
       {/* Circle */}
       <div className="absolute left-[12.3%] top-[6%] z-[1] h-[218px] w-[218px] overflow-hidden rounded-full opacity-[0.6] min-[768px]:max-[1499px]:left-[9.3%] max-lg:top-[5%] max-md:left-[40px] max-md:top-[4%] max-md:h-[150px] max-md:w-[150px] max-sm:left-[-55px] max-sm:top-[3%] max-sm:h-[130px] max-sm:w-[130px]">
@@ -198,6 +198,10 @@ export default function Banner() {
             )}
 
             <Link href="/contact" className={buttonClass}>
+              <i
+                aria-hidden="true"
+                className="fas fa-download shrink-0 text-[20px]"
+              />
               <span>Contact Us</span>
             </Link>
           </div>
