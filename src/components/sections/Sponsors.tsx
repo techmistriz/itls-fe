@@ -73,7 +73,7 @@ export default function Sponsors() {
             Welcome Aboard
           </p>
 
-          <h2 className="font-poppins text-[30px] font-bold leading-[1.15] text-[#008DD2] sm:text-[45px]">
+          <h2 className="font-poppins text-[30px] font-bold leading-[1.15] text-[#1a1a1a] sm:text-[45px]">
             Sponsors &amp; Partners
           </h2>
 
@@ -90,21 +90,21 @@ export default function Sponsors() {
 
         {!loading && !error && sponsors.length > 0 && (
           <div className="mx-auto mt-[55px] max-w-[1130px]">
-            {/* First two sponsors - centered top row */}
-            <div className="mx-auto grid max-w-[567px] grid-cols-1 sm:grid-cols-2">
-              {sponsors.slice(0, 2).map((item) => {
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
+              {sponsors.map((item, index) => {
                 const sponsor = item.sponsor;
 
                 return (
                   <div
                     key={item.id}
-                    className="group relative flex h-[175px] flex-col items-center justify-center border border-[#e1e8f1] bg-white px-4 transition-all duration-300 hover:z-10"
+                    className="group relative flex h-[156px] flex-col items-center justify-center border border-[#e1e8f1] bg-white px-4 transition-all duration-300 hover:z-10"
+                    style={{ animationDelay: `${index * 0.15}s` }}
                   >
                     <p className="absolute left-0 right-0 top-[11px] text-center text-[16px] font-semibold text-[#777]">
                       {sponsor.sponsor_type}
                     </p>
 
-                    <div className="relative mt-[12px] h-[126px] w-full max-w-[279px]">
+                    <div className="relative mt-[12px] h-[75px] w-[180px]">
                       {sponsor.image && (
                         <a
                           href={sponsor.website_url}
@@ -117,7 +117,7 @@ export default function Sponsors() {
                             src={getSponsorImageUrl(sponsor.image)}
                             alt={sponsor.title}
                             fill
-                            sizes="279px"
+                            sizes="180px"
                             className="cursor-pointer object-contain"
                           />
                         </a>
@@ -127,47 +127,6 @@ export default function Sponsors() {
                 );
               })}
             </div>
-
-            {/* Remaining sponsors */}
-            {sponsors.length > 2 && (
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
-                {sponsors.slice(2).map((item, index) => {
-                  const sponsor = item.sponsor;
-
-                  return (
-                    <div
-                      key={item.id}
-                      className="group relative flex h-[156px] flex-col items-center justify-center border border-[#e1e8f1] bg-white px-4 transition-all duration-300 hover:z-10"
-                      style={{ animationDelay: `${(index + 2) * 0.15}s` }}
-                    >
-                      <p className="absolute left-0 right-0 top-[11px] text-center text-[16px] font-semibold text-[#777]">
-                        {sponsor.sponsor_type}
-                      </p>
-
-                      <div className="relative mt-[12px] h-[75px] w-[180px]">
-                        {sponsor.image && (
-                          <a
-                            href={sponsor.website_url}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            aria-label={`Visit ${sponsor.title} website`}
-                            className="block h-full w-full"
-                          >
-                            <Image
-                              src={getSponsorImageUrl(sponsor.image)}
-                              alt={sponsor.title}
-                              fill
-                              sizes="180px"
-                              className="cursor-pointer object-contain"
-                            />
-                          </a>
-                        )}
-                      </div>
-                    </div>
-                  );
-                })}
-              </div>
-            )}
           </div>
         )}
 

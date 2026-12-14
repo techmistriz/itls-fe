@@ -5,7 +5,7 @@ import { EVENT_CONFIG } from "@/src/config/event";
 import Link from "next/link";
 
 // Change this to the path of the image shown in the screenshot
-const ABOUT_IMAGE = "/Concept-3.jpg";
+const ABOUT_IMAGE = "/Concept-2.jpg";
 
 const buttonClass =
   "group inline-flex h-[68px] items-center justify-center gap-2 rounded-[6px] border-2 border-[#C62027] bg-[#C62027] px-[28px] font-archivo text-[16px] font-bold uppercase text-white transition-all duration-300 hover:bg-transparent hover:text-[#C62027] hover:shadow-lg max-md:h-[60px] max-md:text-[15px]";
@@ -39,33 +39,36 @@ export default function AboutSummit() {
                 priority
                 className="object-cover object-center"
               />
+              <div className="absolute inset-0 bg-black/20" />
             </div>
 
             {/* Content */}
             <div className="flex flex-col justify-center bg-white px-[40px] py-[20px] max-lg:px-8 max-sm:px-5 max-sm:py-8">
-              <p className="font-archivo text-[27px] font-bold leading-[1.25] text-[#C62027] max-lg:text-[24px] max-sm:text-[22px]">
-                Science. Scale. Scrutiny.
+              <p className="font-archivo text-[27px] font-bold leading-[1.25] text-[#d52f39] max-lg:text-[24px] max-sm:text-[22px]">
+                Content. Commerce. Code.
               </p>
 
-              <h2 className="mt-3 font-poppins text-[46px] font-bold leading-[1.1] tracking-[-0.5px] text-[#008DD2] max-xl:text-[32px] max-md:text-[28px] max-sm:text-[26px]">
-                When Science Moves Faster, Can the Law Keep Up?
+              <h2 className="mt-3 font-poppins text-[46px] font-bold leading-[1.1] tracking-[-0.5px] text-[#1a1a1a] max-xl:text-[32px] max-md:text-[28px] max-sm:text-[26px]">
+                Right from Laws to Rules.
               </h2>
 
               <span className="mt-4 block h-[3px] w-[135px] bg-[#C62027]" />
 
               <p className="mt-5 font-archivo text-[17px] leading-[1.55] text-[#333] max-sm:text-[16px]">
-                India’s pharma, life sciences and healthcare sectors are
-                entering a new regulatory cycle. Drug and device rules are
-                evolving. AI is reshaping discovery and diagnosis. E-pharmacy is
-                testing traditional models. Compliance, pricing, competition,
-                patient data and IP are becoming increasingly interconnected.
+                India’s media and entertainment economy is entering a new
+                regulatory era. AI is challenging ownership. Platforms are
+                reshaping distribution. Gaming is searching for new models.
+                Advertising is under greater scrutiny. And the boundaries
+                between television, OTT, social media and the creator economy
+                are disappearing.
               </p>
               <p className="mt-5 font-archivo text-[17px] leading-[1.55] text-[#333] max-sm:text-[16px]">
-                PLCS 2026 brings together senior legal leaders, policymakers and
-                industry decision-makers to examine the rules shaping the new
-                healthcare ecosystem. 4 focused conversations. 1 rapidly
-                evolving sector. And a legal landscape where innovation, access,
-                accountability and patient safety increasingly meet.
+                MAELS 2026 brings together industry leaders, policymakers and
+                leading legal minds to confront the questions behind this
+                transformation — from broadcasting and content regulation to AI
+                and copyright, platform liability, advertising, data and
+                monetisation. 4 provocative conversations. 1 rapidly converging
+                industry. And a rulebook that is still being written.
               </p>
 
               <div className="mt-4 flex flex-wrap items-center gap-4 max-sm:justify-center">

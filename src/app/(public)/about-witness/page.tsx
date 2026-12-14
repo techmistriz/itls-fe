@@ -21,7 +21,7 @@ export default function AboutWitnessPage() {
               Your Witness Please
             </p>
 
-            <h2 className="mt-3 font-poppins text-[44px] font-bold leading-[1.15] text-[#008dd2]">
+            <h2 className="mt-3 font-poppins text-[44px] font-bold leading-[1.15] text-[#1a1a1a]">
               Why Lex Witness?
             </h2>
 

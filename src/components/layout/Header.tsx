@@ -120,9 +120,9 @@ export default function Header() {
           <Link
             href={actionButton.href}
             onClick={(event) => handleNavigationClick(event, actionButton.href)}
-            className="group ml-4 hidden h-[64px] shrink-0 items-center justify-center gap-2 rounded-[6px] border border-transparent bg-[#008DD2]  px-5 text-[14px] font-medium text-white transition-all duration-300 hover:border-[#C62027] hover:bg-[#c9060a] hover:text-[#fff] xl:ml-5 xl:px-6 xl:text-[14px] lg:flex"
+            className="group ml-4 hidden h-[64px] shrink-0 items-center justify-center gap-2 rounded-[6px] border border-transparent bg-[#d52f39]  px-5 text-[14px] font-medium text-white transition-all duration-300 hover:border-[#C62027] hover:bg-transparent hover:text-[#d52f39] xl:ml-5 xl:px-6 xl:text-[14px] lg:flex"
           >
-            <GalleryIcon className="shrink-0 text-white transition-colors duration-300 group-hover:text-[#fff]" />
+            <GalleryIcon className="shrink-0 text-white transition-colors duration-300 group-hover:text-[#d52f39]" />
             <span>{actionButton.label}</span>
           </Link>
 

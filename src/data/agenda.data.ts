@@ -1,8 +1,8 @@
 export const agendaContent = {
-  subtitle: "Power Packed & Scintillating Discussions.",
+  subtitle: "Power Packed & Brain Storming Discussions.",
   title: "Panel Discussions, Focussed ",
-  titleSecondLine: "Presentation & Veteran Talks",
-  fallbackEventTitle: "REAL ESTATE & CONSTRUCTION LEGAL SUMMIT",
+  titleSecondLine: "Presentation, Veteran Talks & More",
+  fallbackEventTitle: "Media, Advertising & Entertainment Legal Summit 2026",
 };
 
 export const agendaDecorations = [

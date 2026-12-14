@@ -8,8 +8,8 @@ import { EVENT_CONFIG } from "@/src/config/event";
 import Link from "next/link";
 import { formatDateWithOrdinal } from "@/src/utils/date";
 
-const BANNER_BG = "#008DD2";
-const BANNER_LOGO = "/PLCS26-LOGO.jpg";
+const BANNER_BG = "#2E2E2E";
+const BANNER_LOGO = "/Concept-3.jpg";
 
 export default function Banner() {
   const { events, loading } = useEvents();
