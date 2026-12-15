@@ -175,7 +175,7 @@ export default function Banner() {
             className="h-auto w-[342px] max-w-full rounded-b-3xl max-md:w-[290px] max-sm:w-[230px]"
           />
         </div>
-        {/* Dynamic Content */}
+        {/* Dynamic Contents */}
         <motion.div
           className="flex min-h-[330px] w-full shrink-0 flex-col items-center max-md:min-h-0"
           variants={containerVariants}
