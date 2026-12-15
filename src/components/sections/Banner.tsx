@@ -7,6 +7,7 @@ import { useEvents } from "@/src/hooks/useEvents";
 import { EVENT_CONFIG } from "@/src/config/event";
 import Link from "next/link";
 import { formatDateWithOrdinal } from "@/src/utils/date";
+import { motion } from "framer-motion";
 
 const BANNER_BG = "#2E2E2E";
 const BANNER_LOGO = "/Concept-3.jpg";
@@ -68,10 +69,34 @@ export default function Banner() {
   const buttonClass =
     "group inline-flex h-[54px] w-full max-w-[200px] items-center justify-center gap-2 rounded-[6px] border border-transparent bg-[#c9060a] px-3 font-archivo text-[14px] font-bold uppercase text-white shadow-sm transition-all duration-300 hover:border-[#c9060a] hover:bg-white hover:text-[#c9060a] hover:shadow-lg sm:h-[60px] sm:w-auto sm:max-w-none sm:px-6 sm:text-[14px]";
 
+  const containerVariants = {
+    hidden: {},
+    visible: {
+      transition: {
+        staggerChildren: 0.2,
+      },
+    },
+  };
+
+  const itemVariants = {
+    hidden: {
+      opacity: 0,
+      y: 45,
+    },
+    visible: {
+      opacity: 1,
+      y: 0,
+      transition: {
+        duration: 0.8,
+        ease: [0.22, 1, 0.36, 1] as const,
+      },
+    },
+  };
+
   return (
     <section
       style={{ backgroundColor: BANNER_BG }}
-      className="relative mt-[78px] flex min-h-[664px] w-full items-center justify-center overflow-hidden max-lg:min-h-[620px] max-md:min-h-[680px] max-md:py-[60px] max-sm:min-h-[700px] max-sm:py-[50px]"
+      className="relative mt-[40px] sm:mt-[76px] flex min-h-[664px] w-full items-center justify-center overflow-hidden max-lg:min-h-[620px] max-md:min-h-0 max-md:py-12 max-sm:py-10"
     >
       {/* Corner Blob */}
       <svg
@@ -138,44 +163,58 @@ export default function Banner() {
       </div>
 
       {/* Main Content */}
-      <div className="relative z-10 mx-auto   flex w-full max-w-[1170px] flex-col items-center px-2  text-center max-md:px-3 max-sm:px-3">
+      <div className="relative z-10 mx-auto flex w-full max-w-[1170px] flex-col items-center px-2 text-center max-md:px-5 max-sm:px-4">
         {/* Main Logo */}
-        <div className="mb-6 flex h-[260px] w-full shrink-0 items-center justify-center max-md:mb-5 max-md:h-[230px] max-sm:h-[210px]">
+        <div className="mb-6 flex h-[260px] w-full shrink-0 items-center justify-center max-md:mb-5 max-md:h-[210px] max-sm:mb-4 max-sm:h-[170px]">
           <Image
             src={BANNER_LOGO}
             alt={event?.title || "Pharma Legal & Compliance Summit 2026"}
             width={1536}
             height={1088}
             priority
-            className="h-auto w-[342px] max-w-full rounded-b-3xl"
+            className="h-auto w-[342px] max-w-full rounded-b-3xl max-md:w-[290px] max-sm:w-[230px]"
           />
         </div>
-        {/* Dynamic Content - Fixed Height */}
-        <div className="flex min-h-[330px] w-full shrink-0 flex-col items-center">
+        {/* Dynamic Content */}
+        <motion.div
+          className="flex min-h-[330px] w-full shrink-0 flex-col items-center max-md:min-h-0"
+          variants={containerVariants}
+          initial="hidden"
+          animate={!loading && event ? "visible" : "hidden"}
+        >
           {/* Title */}
-          <div className="flex h-[106px] w-full shrink-0 items-center justify-center sm:mt-4 max-md:mt-8 max-sm:mb-8">
+          <motion.div
+            variants={itemVariants}
+            className="flex h-[106px] w-full shrink-0 items-center justify-center sm:mt-4 max-md:h-auto max-md:min-h-[90px] max-md:mt-4 max-sm:mt-2 max-sm:min-h-0 max-sm:px-1"
+          >
             {!loading && event && (
-              <h1 className=" max-w-295 font-poppins text-[48px] font-extrabold leading-[1.18] tracking-[-1px] text-white max-lg:text-[42px] max-md:max-w-175 max-md:text-[36px] max-md:leading-[1.2] max-md:tracking-[-0.5px] max-sm:max-w-full max-sm:text-[36px] max-sm:leading-[1.2] max-sm:tracking-[-0.3px] ">
+              <h1 className="max-w-295 font-poppins text-[48px] font-extrabold leading-[1.18] tracking-[-1px] text-white max-lg:text-[42px] max-md:max-w-[700px] max-md:text-[36px] max-md:leading-[1.2] max-sm:text-[27px] max-sm:leading-[1.25] max-sm:tracking-normal">
                 {event.title}
               </h1>
             )}
-          </div>
+          </motion.div>
 
           {/* Date + Venue */}
-          <div className="flex h-auto min-h-[62px] w-full shrink-0 items-center justify-center max-sm:mb-4">
+          <motion.div
+            variants={itemVariants}
+            className="flex h-auto min-h-[62px] w-full shrink-0 items-center justify-center max-md:min-h-0 max-sm:mt-5"
+          >
             {!loading && event && (
-              <p className=" mt-8 font-poppins text-[24px] font-medium uppercase leading-[39px] text-white max-lg:mt-7 max-lg:text-[21px] max-md:mt-6 max-md:max-w-[650px] max-md:text-[19px] max-md:leading-[1.35] max-sm:mt-5 max-sm:max-w-[330px] max-sm:text-[18px] max-sm:leading-[1.5] ">
+              <p className="mt-8 font-poppins text-[24px] font-medium uppercase leading-[39px] text-white max-lg:mt-7 max-lg:text-[21px] max-md:mt-5 max-md:max-w-[650px] max-md:text-[19px] max-md:leading-[1.5] max-sm:mt-0 max-sm:max-w-[350px] max-sm:text-[15px] max-sm:leading-[1.6]">
                 {event.date ? formatDateWithOrdinal(event.date) : ""},{" "}
                 {location}
               </p>
             )}
-          </div>
+          </motion.div>
 
           {/* Description */}
           {!EVENT_CONFIG.registrationOpen && (
-            <div className="flex h-auto min-h-[100px] w-full shrink-0 items-center justify-center max-sm:mb-4">
+            <motion.div
+              variants={itemVariants}
+              className="flex h-auto min-h-[100px] w-full shrink-0 items-center justify-center max-md:min-h-0 max-sm:mt-5"
+            >
               {!loading && event && (
-                <p className="mt-12 max-w-[720px] font-archivo text-[16px] font-normal leading-[1.65] text-white max-lg:mt-10 max-md:mt-8 max-md:max-w-[650px] max-md:text-[15px] max-sm:mt-7 max-sm:max-w-[340px] max-sm:text-[16px] max-sm:leading-[1.7]">
+                <p className="mt-12 max-w-[720px] font-archivo text-[16px] font-normal leading-[1.65] text-white max-lg:mt-10 max-md:mt-7 max-md:max-w-[650px] max-md:text-[15px] max-sm:mt-0 max-sm:max-w-[340px] max-sm:text-[14px] max-sm:leading-[1.7]">
                   The 2026 Edition was a massive success and we now look forward
                   to the 2027 Edition.
                   <br />
@@ -183,11 +222,14 @@ export default function Banner() {
                   get in touch with us.
                 </p>
               )}
-            </div>
+            </motion.div>
           )}
 
           {/* CTA Buttons */}
-          <div className="mt-8 flex w-full flex-col items-center justify-center gap-3 px-2 max-sm:mt-6 sm:flex-row sm:flex-wrap sm:gap-4 sm:px-0">
+          <motion.div
+            variants={itemVariants}
+            className="mt-8 flex w-full flex-col items-center justify-center gap-3 px-2 max-md:mt-7 max-sm:mt-6 sm:flex-row sm:flex-wrap sm:gap-4 sm:px-0"
+          >
             {!loading && event && EVENT_CONFIG.registrationOpen && (
               <>
                 <Link
@@ -215,14 +257,8 @@ export default function Banner() {
               />
               <span>Contact Us</span>
             </Link>
-          </div>
-
-          {/* Dots */}
-          <div className="dots-group mt-4 hidden translate-x-[8px] sm:translate-x-[12px] md:block md:translate-x-[55px]">
-            <DotsRow className="mt-4 max-md:mt-3 max-sm:mt-6" />
-            <DotsRow className="mt-3 max-sm:mt-2" />
-          </div>
-        </div>
+          </motion.div>
+        </motion.div>
       </div>
     </section>
   );
