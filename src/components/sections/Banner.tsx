@@ -1,7 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import { DotsRow } from "@/src/components/ui/DotsRow";
 import MouseParallax from "../ui/MouseParallax";
 import { useEvents } from "@/src/hooks/useEvents";
 import { EVENT_CONFIG } from "@/src/config/event";
