@@ -8,45 +8,41 @@ import SiteLoader from "../components/layout/SiteLoader";
 import { Toaster } from "react-hot-toast";
 import type { Metadata } from "next";
 
-const siteUrl = "https://www.maels.in";
+const siteUrl = "https://www.itlegalsummit.com";
+const siteTitle = "The Lex Witness 11th Annual IT Legal Summit 2026";
+const siteDescription =
+  "Limited Seats Left! Register Now. The Lex Witness 11th Annual IT Legal Summit";
+const ogImage = `${siteUrl}/wp-content/uploads/2023/10/LW-Brand.jpeg`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
 
-  title:
-    "The Lex Witness 11th Annual Media, Advertising & Entertainment Legal Summit 2026",
-
-  description: "8th October 2026, Taj Santacruz, Mumbai",
+  title: siteTitle,
+  description: siteDescription,
 
   alternates: {
-    canonical: siteUrl,
+    canonical: siteUrl + "/",
   },
 
   openGraph: {
-    title:
-      "The Lex Witness 11th Annual Media, Advertising & Entertainment Legal Summit 2026",
-    description: "8th October 2026, Taj Santacruz, Mumbai",
-    url: siteUrl,
-    siteName:
-      "The Lex Witness 11th Annual Media, Advertising and Entertainment Legal Summit",
+    title: siteTitle,
+    description: siteDescription,
+    url: siteUrl + "/",
+    siteName: siteTitle,
     locale: "en_US",
     type: "website",
     images: [
       {
-        url: "https://www.maels.in/wp-content/uploads/2026/08/LW-Brand.jpeg",
+        url: ogImage,
         width: 300,
         height: 300,
-        alt: "The Lex Witness 11th Annual Media, Advertising & Entertainment Legal Summit 2026",
+        alt: siteTitle,
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title:
-      "The Lex Witness 11th Annual Media, Advertising & Entertainment Legal Summit 2026",
-    description: "8th October 2026, Taj Santacruz, Mumbai",
-    images: ["https://www.maels.in/wp-content/uploads/2026/08/LW-Brand.jpeg"],
   },
 
   robots: {
@@ -59,6 +55,11 @@ export const metadata: Metadata = {
       "max-snippet": -1,
       "max-video-preview": -1,
     },
+  },
+
+  other: {
+    "article:modified_time": "2026-11-22T22:05:28+00:00",
+    "og:image:type": "image/jpeg",
   },
 };
 

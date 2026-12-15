@@ -11,7 +11,7 @@ import { DotsRow } from "../ui/DotsRow";
 
 const BANNER_BG = "/alexandre-debieve-FO7JIlwjOtU-unsplash-1.jpeg";
 const BANNER_OVERLAY = "/images/overlay2.png";
-// BANNER_LOGO is unused, so you can remove it
+const BANNER_LOGO = "/Logo-ITLS2026.jpg";
 
 export default function Banner() {
   const { events, loading } = useEvents();
@@ -185,6 +185,17 @@ export default function Banner() {
       {/* Main Content */}
       <div className="relative z-10 mx-auto flex w-full max-w-[1170px] flex-col items-center px-2 text-center max-md:px-5 max-sm:px-4">
         {/* Main Logo */}
+
+        <div className="-mt-16 mb-6 flex h-[260px] w-full shrink-0 items-center justify-center max-md:-mt-12 max-md:mb-5 max-md:h-[210px] max-sm:-mt-10 max-sm:mb-4 max-sm:h-[170px]">
+          <Image
+            src={BANNER_LOGO}
+            alt={event?.title || "Pharma Legal & Compliance Summit 2026"}
+            width={1536}
+            height={1088}
+            priority
+            className="h-auto w-[342px] max-w-full rounded-b-3xl max-md:w-[290px] max-sm:w-[230px]"
+          />
+        </div>
 
         {/* Dynamic Contents */}
         <motion.div
