@@ -15,10 +15,10 @@ export default function AudienceProfile() {
     >
       <div className="relative z-10 mx-auto px-5 text-center">
         <p className="mb-[8px] text-[18px] font-semibold leading-tight text-[#C62027] sm:text-[32px]">
-          Network with a Perfect Blend of Legal Professionals.
+          Network with a perfect blend of legal professionals.
         </p>
-        <h2 className="text-[30px] font-bold leading-[1.15] text-[#1a1a1a] sm:text-[45px] font-poppins">
-          Key Profiles
+        <h2 className="text-[30px] font-bold leading-[1.15] text-[#008dd2] sm:text-[45px] font-poppins">
+          Audience Profile
         </h2>
         <div className="mx-auto mt-[15px] h-[3px] w-[95px] bg-[#C62027]" />
       </div>
@@ -34,7 +34,7 @@ export default function AudienceProfile() {
               onMouseLeave={() => setActiveCard(null)}
               className={`audience-card relative h-[335px] w-full cursor-pointer overflow-hidden rounded-[0_0_18px_0px] px-[25px] py-[35px] text-center transition-all duration-500 ease-out md:w-[370px] ${
                 isActive
-                  ? "bg-[#1a1a1a] shadow-[0_15px_40px_rgba(50,70,110,0.20)]"
+                  ? "bg-[#008dd2] shadow-[0_15px_40px_rgba(50,70,110,0.20)]"
                   : "bg-white shadow-[30px_10px_90px_0px_rgba(0,0,0,0.1)]"
               }`}
             >
@@ -60,7 +60,7 @@ export default function AudienceProfile() {
 
               <h3
                 className={`relative z-10 mt-[25px] text-[20px] font-poppins font-semibold leading-[1.25] transition-colors duration-300 ${
-                  isActive ? "text-white" : "text-[#1a1a1a]"
+                  isActive ? "text-white" : "text-[#008dd2]"
                 }`}
               >
                 {card.title}
