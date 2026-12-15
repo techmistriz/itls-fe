@@ -94,7 +94,7 @@ export default function Banner() {
   };
 
   return (
-    <section className="relative mt-[40px] sm:mt-[76px] flex min-h-[664px] w-full items-center justify-center overflow-hidden bg-[#2a0a6e] max-lg:min-h-[620px] max-md:min-h-0 max-md:py-12 max-sm:py-10">
+    <section className="relative mt-[40px] sm:mt-[76px] flex w-full items-start justify-center overflow-hidden bg-[#2a0a6e] pb-10 max-md:py-12 max-sm:py-10">
       {/* Layer 1: circuit board photo */}
       <Image
         src={BANNER_BG}
@@ -186,10 +186,11 @@ export default function Banner() {
       <div className="relative z-10 mx-auto flex w-full max-w-[1170px] flex-col items-center px-2 text-center max-md:px-5 max-sm:px-4">
         {/* Main Logo */}
 
-        <div className="-mt-16 mb-6 flex h-[260px] w-full shrink-0 items-center justify-center max-md:-mt-12 max-md:mb-5 max-md:h-[210px] max-sm:-mt-10 max-sm:mb-4 max-sm:h-[170px]">
+        {/* Main Logo */}
+        <div className="flex w-full shrink-0 items-start justify-center">
           <Image
             src={BANNER_LOGO}
-            alt={event?.title || "Pharma Legal & Compliance Summit 2026"}
+            alt={event?.title || "IT Legal Summit 2026"}
             width={1536}
             height={1088}
             priority
@@ -199,7 +200,7 @@ export default function Banner() {
 
         {/* Dynamic Contents */}
         <motion.div
-          className="flex min-h-[330px] w-full shrink-0 flex-col items-center max-md:min-h-0"
+          className="mt-10 flex min-h-[330px] w-full shrink-0 flex-col items-center max-md:mt-6 max-md:min-h-0"
           variants={containerVariants}
           initial="hidden"
           animate={!loading && event ? "visible" : "hidden"}
