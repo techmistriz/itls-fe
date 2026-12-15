@@ -4,7 +4,7 @@ import { GalleryIcon } from "@/src/components/icons/GalleryIcon";
 import { EVENT_CONFIG } from "@/src/config/event";
 import Link from "next/link";
 
-const ABOUT_IMAGE = "/Concept-2.jpg";
+const ABOUT_IMAGE = "/itsummit-section-2.jpg";
 
 const buttonClass =
   "group inline-flex h-[68px] items-center justify-center gap-2 rounded-[6px] border-2 border-[#C62027] bg-[#C62027] px-[28px] font-archivo text-[16px] font-bold uppercase text-white transition-all duration-300 hover:bg-transparent hover:text-[#C62027] hover:shadow-lg max-md:h-[56px] max-md:px-5 max-md:text-[14px] max-sm:w-full max-sm:max-w-[240px] max-sm:h-[52px] max-sm:px-4 max-sm:text-[13px]";
@@ -43,33 +43,41 @@ export default function AboutSummit() {
             </div>
 
             {/* Content */}
-            <div className="flex flex-col justify-center bg-white px-[40px] py-[20px] max-lg:px-8 max-md:px-7 max-md:py-9 max-sm:px-5 max-sm:py-7">
+            <div className="flex flex-col justify-center bg-white px-[38px] py-[20px] max-lg:px-8 max-md:px-7 max-md:py-9 max-sm:px-5 max-sm:py-7">
               <p className="font-archivo text-[27px] font-bold leading-[1.25] text-[#d52f39] max-lg:text-[24px] max-md:text-[22px] max-sm:text-[19px]">
-                Content. Commerce. Code.
+                Rewriting the Rules of the Tech Economy
               </p>
 
-              <h2 className="mt-3 font-poppins text-[46px] font-bold leading-[1.1] tracking-[-0.5px] text-[#1a1a1a] max-xl:text-[32px] max-md:text-[30px] max-md:leading-[1.2] max-sm:mt-2 max-sm:text-[25px] max-sm:leading-[1.25]">
-                Right from Laws to Rules.
+              <h2 className="mt-3 font-poppins text-[42px] font-bold leading-[1.1] tracking-[-0.4px] text-[#008dd2] max-xl:text-[32px] max-md:text-[30px] max-md:leading-[1.2] max-sm:mt-2 max-sm:text-[25px] max-sm:leading-[1.25]">
+                A Summit Designed for the New Legal Reality
               </h2>
 
               <span className="mt-4 block h-[3px] w-[135px] bg-[#C62027] max-sm:mt-3 max-sm:w-[100px]" />
 
               <p className="mt-5 font-archivo text-[17px] leading-[1.55] text-[#333] max-md:mt-4 max-md:text-[16px] max-sm:mt-4 max-sm:text-[14px] max-sm:leading-[1.65]">
-                India’s media and entertainment economy is entering a new
-                regulatory era. AI is challenging ownership. Platforms are
-                reshaping distribution. Gaming is searching for new models.
-                Advertising is under greater scrutiny. And the boundaries
-                between television, OTT, social media and the creator economy
-                are disappearing.
+                As technology businesses evolve into complex, globally
+                distributed ecosystems, the role of law is undergoing a
+                fundamental shift - from reactive compliance to proactive
+                enterprise strategy.
               </p>
 
               <p className="mt-5 font-archivo text-[17px] leading-[1.55] text-[#333] max-md:mt-4 max-md:text-[16px] max-sm:mt-4 max-sm:text-[14px] max-sm:leading-[1.65]">
-                MAELS 2026 brings together industry leaders, policymakers and
-                leading legal minds to confront the questions behind this
-                transformation — from broadcasting and content regulation to AI
-                and copyright, platform liability, advertising, data and
-                monetisation. 4 provocative conversations. 1 rapidly converging
-                industry. And a rulebook that is still being written.
+                <span className="text-[#008dd2] font-bold">
+                  The Lex Witness 11th Annual IT Legal Summit 2026
+                </span>{" "}
+                is built around this transformation.
+              </p>
+
+              <p className="mt-5 font-archivo text-[17px] leading-[1.55] text-[#333] max-md:mt-4 max-md:text-[16px] max-sm:mt-4 max-sm:text-[14px] max-sm:leading-[1.65]">
+                This year, the conversation moves decisively into the{" "}
+                <span className="font-bold">
+                  boardroom - where legal teams are shaping decisions around AI
+                  adoption, cross-border expansion, digital infrastructure, and
+                  high-stake transactions.
+                </span>{" "}
+                The focus is not just on understanding regulation, but on using
+                legal frameworks to drive control, resilience, and long-term
+                value in tech-driven enterprises.
               </p>
 
               {/* CTA Buttons */}
@@ -81,7 +89,7 @@ export default function AboutSummit() {
                 )}
 
                 <Link href="/#gallery" className={buttonClass}>
-                  <GalleryIcon className="shrink-0 text-white transition-colors duration-300 group-hover:text-[#C9060A]" />
+                  <GalleryIcon className="shrink-0 text-white transition-colors duration-300 group-hover:text-[#c9060a]" />
                   <span>Summit Gallery</span>
                 </Link>
               </div>

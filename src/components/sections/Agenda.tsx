@@ -83,7 +83,7 @@ export default function Agenda() {
             {agendaContent.subtitle}
           </p>
 
-          <h2 className="mx-auto max-w-[850px] font-poppins text-[24px] font-extrabold leading-[1.25] text-[#1a1a1a] sm:text-[45px] sm:leading-[1.2] lg:text-[42px]">
+          <h2 className="mx-auto max-w-[850px] font-poppins text-[24px] font-extrabold leading-[1.25] text-[#008dd2] sm:text-[45px] sm:leading-[1.2] lg:text-[42px]">
             {agendaContent.title}
             <br className="hidden sm:block" />
             {agendaContent.titleSecondLine}
@@ -94,7 +94,7 @@ export default function Agenda() {
 
         <div className="relative w-full">
           {/* Dynamic Event Title */}
-          <div className="relative z-10 mx-auto flex min-h-[65px] w-full max-w-[630px] items-center justify-center bg-[#1a1a1a] px-4 py-3 text-center shadow-sm sm:min-h-[80px] sm:px-5 sm:py-4">
+          <div className="relative z-10 mx-auto flex min-h-[65px] w-full max-w-[630px] items-center justify-center bg-[#008dd2] px-4 py-3 text-center shadow-sm sm:min-h-[80px] sm:px-5 sm:py-4">
             <p className="font-archivo text-[13px] font-medium leading-[1.4] text-white sm:text-[18px]">
               {event?.title || agendaContent.fallbackEventTitle}
             </p>
@@ -131,7 +131,7 @@ export default function Agenda() {
                     {/* Title + Short Description */}
                     <div className="min-w-0 flex-1 pr-0.5 sm:pr-3">
                       <h3
-                        className="block font-poppins text-[13px] font-semibold leading-[1.4] text-[#1a1a1a] sm:text-[18px] lg:text-[23px] [&_span]:text-[#C62027]"
+                        className="block font-poppins text-[13px] font-semibold leading-[1.4] text-[#008dd2] sm:text-[18px] lg:text-[23px] [&_span]:text-[#C62027]"
                         dangerouslySetInnerHTML={{
                           __html: item.agenda_title,
                         }}
@@ -148,7 +148,7 @@ export default function Agenda() {
                     {hasExpandableContent && (
                       <span
                         className={`mt-0.5 flex h-[26px] w-[26px] shrink-0 items-center justify-center rounded-full font-poppins text-[20px] font-light leading-none text-white transition-colors duration-200 sm:h-[31px] sm:w-[31px] sm:text-[25px] ${
-                          isOpen ? "bg-[#C62027]" : "bg-[#1a1a1a]"
+                          isOpen ? "bg-[#C62027]" : "bg-[#008dd2]"
                         }`}
                       >
                         {isOpen ? "−" : "+"}

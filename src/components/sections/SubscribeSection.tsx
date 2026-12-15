@@ -105,11 +105,11 @@ export default function SubscribeSection() {
       <div className="absolute bottom-0 left-0 right-0 z-[1] h-[75px] bg-gradient-to-b from-transparent to-white" />
 
       <div className="relative z-[2] mx-auto w-full max-w-[1170px] text-center">
-        <p className="mb-[6px] font-poppins text-[22px] font-semibold leading-[1.25] text-[#F57C16] max-md:text-[19px]">
+        <p className="mb-[6px] font-poppins text-[22px] font-semibold leading-[1.25] text-[#c9060a] max-md:text-[19px]">
           Get Involved
         </p>
 
-        <h2 className="mb-[10px] font-poppins text-[38px] font-bold leading-[1.15] text-[#1a1a1a] max-md:text-[30px] max-sm:text-[26px]">
+        <h2 className="mb-[10px] font-poppins text-[38px] font-bold leading-[1.15] text-[#008dd2] max-md:text-[30px] max-sm:text-[26px]">
           As a Speaker, Sponsor or a Delegate
         </h2>
 

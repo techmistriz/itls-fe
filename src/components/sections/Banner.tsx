@@ -7,9 +7,11 @@ import { EVENT_CONFIG } from "@/src/config/event";
 import Link from "next/link";
 import { formatDateWithOrdinal } from "@/src/utils/date";
 import { motion } from "framer-motion";
+import { DotsRow } from "../ui/DotsRow";
 
-const BANNER_BG = "#2E2E2E";
-const BANNER_LOGO = "/Concept-3.jpg";
+const BANNER_BG = "/alexandre-debieve-FO7JIlwjOtU-unsplash-1.jpeg";
+const BANNER_OVERLAY = "/images/overlay2.png";
+// BANNER_LOGO is unused, so you can remove it
 
 export default function Banner() {
   const { events, loading } = useEvents();
@@ -66,8 +68,7 @@ export default function Banner() {
   };
 
   const buttonClass =
-    "group inline-flex h-[54px] w-full max-w-[200px] items-center justify-center gap-2 rounded-[6px] border border-transparent bg-[#c9060a] px-3 font-archivo text-[14px] font-bold uppercase text-white shadow-sm transition-all duration-300 hover:border-[#c9060a] hover:bg-white hover:text-[#c9060a] hover:shadow-lg sm:h-[60px] sm:w-auto sm:max-w-none sm:px-6 sm:text-[14px]";
-
+    "group inline-flex h-[54px] w-full max-w-[200px] items-center justify-center gap-2 rounded-[6px] border border-transparent bg-[#0090d0] px-3 font-archivo text-[14px] font-bold uppercase text-white shadow-sm transition-all duration-300 hover:border-[#0090d0] hover:bg-white hover:text-[#0090d0] hover:shadow-lg sm:h-[60px] sm:w-auto sm:max-w-none sm:px-6 sm:text-[14px]";
   const containerVariants = {
     hidden: {},
     visible: {
@@ -93,10 +94,30 @@ export default function Banner() {
   };
 
   return (
-    <section
-      style={{ backgroundColor: BANNER_BG }}
-      className="relative mt-[40px] sm:mt-[76px] flex min-h-[664px] w-full items-center justify-center overflow-hidden max-lg:min-h-[620px] max-md:min-h-0 max-md:py-12 max-sm:py-10"
-    >
+    <section className="relative mt-[40px] sm:mt-[76px] flex min-h-[664px] w-full items-center justify-center overflow-hidden bg-[#2a0a6e] max-lg:min-h-[620px] max-md:min-h-0 max-md:py-12 max-sm:py-10">
+      {/* Layer 1: circuit board photo */}
+      <Image
+        src={BANNER_BG}
+        alt=""
+        fill
+        priority
+        sizes="100vw"
+        className="z-0 object-cover"
+      />
+
+      {/* Layer 2: gradient overlay image */}
+      <Image
+        src={BANNER_OVERLAY}
+        alt=""
+        fill
+        priority
+        sizes="100vw"
+        className="z-[0] object-cover opacity-90 mix-blend-multiply"
+      />
+
+      {/* Layer 3: deeper purple tint so the photo texture stays faintly visible */}
+      <div className="pointer-events-none absolute inset-0 z-[0] bg-gradient-to-r from-[#2b0f9a]/70 via-[#5a0c9c]/60 to-[#9a0fa8]/60" />
+
       {/* Corner Blob */}
       <svg
         aria-hidden="true"
@@ -111,7 +132,7 @@ export default function Banner() {
         />
       </svg>
       {/* Circle */}
-      <div className="absolute left-[12.3%] top-[2%] z-[1] h-[218px] w-[218px] overflow-hidden rounded-full opacity-[0.6] min-[768px]:max-[1499px]:left-[9.3%] max-lg:top-[5%] max-md:left-[40px] max-md:top-[4%] max-md:h-[150px] max-md:w-[150px] max-sm:left-[-55px] max-sm:top-[3%] max-sm:h-[130px] max-sm:w-[130px]">
+      <div className="absolute left-[12.3%] top-[6%] z-[1] h-[218px] w-[218px] overflow-hidden rounded-full opacity-[0.6] min-[768px]:max-[1499px]:left-[9.3%] max-lg:top-[5%] max-md:left-[40px] max-md:top-[4%] max-md:h-[150px] max-md:w-[150px] max-sm:left-[-55px] max-sm:top-[3%] max-sm:h-[130px] max-sm:w-[130px]">
         <Image
           src="/images/red-circle-shape.png"
           alt=""
@@ -164,16 +185,7 @@ export default function Banner() {
       {/* Main Content */}
       <div className="relative z-10 mx-auto flex w-full max-w-[1170px] flex-col items-center px-2 text-center max-md:px-5 max-sm:px-4">
         {/* Main Logo */}
-        <div className="mb-6 flex h-[260px] w-full shrink-0 items-center justify-center max-md:mb-5 max-md:h-[210px] max-sm:mb-4 max-sm:h-[170px]">
-          <Image
-            src={BANNER_LOGO}
-            alt={event?.title || "Pharma Legal & Compliance Summit 2026"}
-            width={1536}
-            height={1088}
-            priority
-            className="h-auto w-[342px] max-w-full rounded-b-3xl max-md:w-[290px] max-sm:w-[230px]"
-          />
-        </div>
+
         {/* Dynamic Contents */}
         <motion.div
           className="flex min-h-[330px] w-full shrink-0 flex-col items-center max-md:min-h-0"
@@ -257,6 +269,11 @@ export default function Banner() {
               <span>Contact Us</span>
             </Link>
           </motion.div>
+          {/* Dots */}
+          <div className="dots-group mt-4 hidden translate-x-[8px] sm:translate-x-[12px] md:block md:translate-x-[55px]">
+            <DotsRow className="mt-4 max-md:mt-3 max-sm:mt-6" />
+            <DotsRow className="mt-3 max-sm:mt-2" />
+          </div>
         </motion.div>
       </div>
     </section>

@@ -1,15 +1,21 @@
 import type { VenueImage, VenueInfo } from "@/src/types";
 
 export const venueImages: VenueImage[] = [
-  { src: "/Taj-Santacruz-2.jpg", alt: "Taj Santacruz, Mumbai Venue" },
-  { src: "/Taj-Santacruz-scaled.jpg", alt: "Taj Santacruz, Mumbai" },
+  {
+    src: "/shangri-la-hotel-bengaluru.jpg",
+    alt: "Palace Rd, Abshot Layout, Vasanth Nagar",
+  },
+  {
+    src: "/shangri-la-hotel-bengaluru-2.jpg",
+    alt: "Shangri-La, Bengaluru",
+  },
 ];
 
 export const venueInfo: VenueInfo = {
-  name: "Taj Santacruz, Mumbai",
-  address: "Santacruz East, Mumbai, Maharashtra 400099",
+  name: "Shangri-La, Bengaluru",
+  address: "Palace Rd, Abshot Layout, Vasanth Nagar",
   mapsEmbedUrl:
-    "https://www.google.com/maps?q=Taj+Santacruz,+Mumbai,+Santacruz+East,+Mumbai,+Maharashtra+400099&output=embed",
+    "https://www.google.com/maps?q=Shangri-La+Bengaluru,+Palace+Road,+Abshot+Layout,+Vasanth+Nagar,+Bengaluru&output=embed",
   directionsUrl:
-    "https://www.google.com/maps/dir/?api=1&destination=Taj+Santacruz,+Mumbai,+Santacruz+East,+Mumbai,+Maharashtra+400099",
+    "https://www.google.com/maps/dir/?api=1&destination=Shangri-La+Bengaluru,+Palace+Road,+Abshot+Layout,+Vasanth+Nagar,+Bengaluru",
 };

@@ -54,13 +54,11 @@ export default function ContactCTA() {
     <section className="relative min-h-[440px] w-full overflow-hidden">
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{
-          backgroundImage: "url('/homepage-img.jpeg')",
-        }}
+        style={{ backgroundImage: "url('/images/count_down_timer_bg.jpg')" }}
       />
 
       {/* Overlay (same as original: #00609CED + multiply) */}
-      <div className="absolute inset-0 bg-[#D90A2C78] mix-blend-multiply" />
+      <div className="absolute inset-0 bg-[#008dd2] mix-blend-multiply" />
 
       <div className="relative z-10 flex min-h-[440px] items-center justify-center px-5 py-[100px]">
         <div className="mx-auto w-full max-w-[1050px] text-center text-white">
@@ -74,7 +72,7 @@ export default function ContactCTA() {
 
           <p className="mx-auto mt-[35px] max-w-[1100px] text-[20px] font-medium leading-[1.65] text-white sm:text-[16px] lg:text-[20px]">
             Whether you are a legal advisor to various corporates in the
-            healthcare, pharma, med-tech domain or you are heading legal, risk,
+            technology, gaming, ITES domain or you are heading legal, risk,
             compliance, data protection mandates, this summit has a lot to
             offer.
           </p>
@@ -85,9 +83,9 @@ export default function ContactCTA() {
               onClick={(event) =>
                 handleNavigationClick(event, actionButton.href)
               }
-              className="group inline-flex h-[64px] w-full max-w-[260px] items-center justify-center gap-2 rounded-[6px] border-2 border-[#c9060a] bg-[#c9060a] px-[27px] font-archivo text-[16px] font-bold text-white transition-all duration-300 hover:bg-white hover:text-[#C62027] hover:shadow-lg sm:w-auto sm:min-w-[220px]"
+              className="group inline-flex h-[64px] w-full max-w-[260px] items-center text-[#c9060a] justify-center gap-2 rounded-[6px] border-2 border-[#C62027] bg-white px-[27px] font-archivo text-[16px] font-bold  transition-all duration-300 hover:bg-[#008dd2] hover:text-[#fff] hover:border-[#008dd2] hover:shadow-lg sm:w-auto sm:min-w-[220px]"
             >
-              <GalleryIcon className="shrink-0 text-white transition-colors duration-300 group-hover:text-[#c9060a]" />
+              <GalleryIcon className="shrink-0 text-[#c9060a] transition-colors duration-300 group-hover:text-[#fff]" />
               <span>{actionButton.label}</span>
             </a>
 

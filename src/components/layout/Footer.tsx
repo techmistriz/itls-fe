@@ -8,7 +8,7 @@ import {
 import Link from "next/link";
 
 const socialClass =
-  "flex size-8 shrink-0 items-center justify-center rounded border border-[#f4f4f4] text-[#C62027] transition-colors hover:border-[#C62027] hover:bg-[#C62027] hover:text-white";
+  "flex size-8 shrink-0 items-center justify-center rounded border border-[#f4f4f4] text-[#008dd2] transition-colors hover:border-[#C62027] hover:bg-[#C62027] hover:text-white";
 
 export default function Footer() {
   return (
@@ -17,7 +17,7 @@ export default function Footer() {
       <div className="mx-auto grid min-h-[523px] w-[1125px] max-w-[calc(100%-40px)] grid-cols-[300px_500px_250px] gap-5 pt-12 max-lg:w-[calc(100%-40px)] max-lg:grid-cols-1 max-lg:gap-10 max-lg:pt-10 max-sm:w-[calc(100%-30px)] max-sm:gap-9 max-sm:pt-9">
         {/* Contact */}
         <div>
-          <h3 className="mb-4 text-lg font-bold text-[#C62027]">CONTACT</h3>
+          <h3 className="mb-4 text-lg font-bold text-[#008dd2]">CONTACT</h3>
 
           {contactPeople.map((person) => (
             <div key={person.email} className="mb-6 text-[15px]">
@@ -101,7 +101,8 @@ export default function Footer() {
         {/* Summit Showcase */}
         <div>
           <h3 className="mb-4 text-lg font-bold text-[#C62027]">
-            Lex Witness Summits Showcase
+            <span className="text-[#008dd2]">Lex</span> Witness{" "}
+            <span className="text-[#008dd2]">Summits Showcase</span>
           </h3>
 
           {summitShowcase.map((summit, i) => (

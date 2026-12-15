@@ -70,11 +70,11 @@ export default function Sponsors() {
       <div className="relative z-10 mx-auto max-w-[1200px] px-5">
         <div className="text-center">
           <p className="mb-[8px] text-[18px] font-semibold leading-tight text-[#C62027] sm:text-[32px]">
-            Welcome Aboard
+            We’re Grateful & Proud
           </p>
 
-          <h2 className="font-poppins text-[30px] font-bold leading-[1.15] text-[#1a1a1a] sm:text-[45px]">
-            Sponsors &amp; Partners
+          <h2 className="font-poppins text-[30px] font-bold leading-[1.15] text-[#008dd2] sm:text-[45px]">
+            ITLS 2026 Sponsors
           </h2>
 
           <div className="mx-auto mt-[17px] h-[3px] w-[95px] bg-[#C62027]" />
