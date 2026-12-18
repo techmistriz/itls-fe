@@ -20,63 +20,64 @@ export interface ExploreLink {
 
 export const contactPeople: ContactPerson[] = [
   {
-    name: "Bhupinder Kaur",
-    role: "Sr. Manager – Brand Innovation",
-    email: "bhupinder@witnesslive.in",
-    phone: "+91-9654155065",
-  },
-  {
     name: "Neelima Maheshwari",
     role: "Sr. Manager – Brand Innovation",
     email: "neelima.maheshwari@witnesslive.in",
     phone: "+91-8800841600",
   },
+  {
+    name: "Bhupinder Kaur",
+    role: "Sr. Manager – Brand Innovation",
+    email: "bhupinder@witnesslive.in",
+    phone: "+91-9654155065",
+  },
 ];
 
 export const summitShowcase: SummitShowcase[] = [
   {
-    title: "The 9th Annual Banking & Finance Legal Summit 2026",
-    description: "Banking / Crypto / Fintech & More",
-    location: "",
-    linkLabel: "www.bfls.in",
-    linkHref: "https://bfls.in/",
-  },
-  {
-    title: "The 12th Annual Grand Masters 2026 – 7 City Series",
-    description: "A pan-India General Counsel, multi-industry format",
-    location:
-      "New Delhi, Mumbai, Pune, Bengaluru, Hyderabad, Chennai & Ahmedabad",
-    linkLabel: "www.grandmasters.in",
-    linkHref: "https://www.grandmasters.in/",
-  },
-  {
-    title: "The 13th Annual Real Estate & Construction Legal Summit 2027",
+    title:
+      "The 12th Annual Real Estate & Construction Legal Summit 2026 / New Delhi",
     description: "Real Estate / Infra / Construction & More",
     location: "",
     linkLabel: "www.rcls.in",
-    linkHref: "https://www.rcls.in/",
+    linkHref: "https://rcls.in/",
   },
   {
-    title: "The 12th Annual IT Legal Summit 2027",
+    title: "The 11th Annual IT Legal Summit 2026 / Bengaluru",
     description: "IT / ITeS / e-Commerce / Gaming & More",
     location: "",
     linkLabel: "www.itlegalsummit.com",
     linkHref: "https://www.itlegalsummit.com/",
   },
   {
+    title: "The 12th Annual Grand Masters 2026",
+    description: "A 7-city pan-India General Counsel Summit Series",
+    location:
+      "Hyderabad Edition, Pune Edition, Chennai Edition, Ahmedabad Edition, New Delhi Edition, Mumbai Edition, Bengaluru Edition",
+    linkLabel: "www.grandmasters.in",
+    linkHref: "https://www.grandmasters.in/",
+  },
+  {
     title:
-      "The 12th Annual Media, Advertising & Entertainment Legal Summit 2027",
+      "The 11th Annual Media, Advertising & Entertainment Legal Summit 2026 / Mumbai",
     description: "A Cross-Sectional Legal Dig on M&E Sector & More",
     location: "",
     linkLabel: "www.maels.in",
-    linkHref: "https://www.maels.in/",
+    linkHref: "https://maels.in/",
   },
   {
-    title: "The 13th Annual Pharma Legal & Compliance Summit 2027",
+    title: "The 12th Annual Pharma Legal & Compliance Summit 2026 / Mumbai",
     description: "Pharma / Healthcare / Medical Devices & More",
     location: "",
     linkLabel: "www.plcs.co.in",
     linkHref: "https://www.plcs.co.in/",
+  },
+  {
+    title: "The 9th Annual Banking & Finance Legal Summit 2026 / Mumbai",
+    description: "Banking / Crypto / Fintech & More",
+    location: "",
+    linkLabel: "www.bfls.in",
+    linkHref: "https://bfls.in/",
   },
 ];
 
