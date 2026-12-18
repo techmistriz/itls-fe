@@ -1,23 +1,19 @@
 "use client";
 
-import {
-  contactPeople,
-  summitShowcase,
-  exploreLinks,
-} from "@/src/data/footer.data";
+import { contactPeople, summitShowcase } from "@/src/data/footer.data";
 import Link from "next/link";
 
 const socialClass =
-  "flex size-8 shrink-0 items-center justify-center rounded border border-[#f4f4f4] text-[#008dd2] transition-colors hover:border-[#C62027] hover:bg-[#C62027] hover:text-white";
+  "flex size-8 shrink-0 items-center justify-center rounded border border-[#f4f4f4] text-[#00609C] transition-colors hover:border-[#C62027] hover:bg-[#C62027] hover:text-white";
 
 export default function Footer() {
   return (
     <footer className="relative w-full bg-[#333] font-sans text-[14px] text-[#eee]">
       {/* Main Footer */}
-      <div className="mx-auto grid min-h-[523px] w-[1125px] max-w-[calc(100%-40px)] grid-cols-[300px_500px_250px] gap-5 pt-12 max-lg:w-[calc(100%-40px)] max-lg:grid-cols-1 max-lg:gap-10 max-lg:pt-10 max-sm:w-[calc(100%-30px)] max-sm:gap-9 max-sm:pt-9">
+      <div className="mx-auto grid min-h-[523px] w-[1125px] max-w-[calc(100%-40px)] grid-cols-[250px_450px_400px] gap-5 pt-12 max-lg:w-[calc(100%-40px)] max-lg:grid-cols-1 max-lg:gap-10 max-lg:pt-10 max-sm:w-[calc(100%-30px)] max-sm:gap-9 max-sm:pt-9">
         {/* Contact */}
         <div>
-          <h3 className="mb-4 text-lg font-bold text-[#008dd2]">CONTACT</h3>
+          <h3 className="mb-4 text-lg font-bold text-[#00609C]">CONTACT</h3>
 
           {contactPeople.map((person) => (
             <div key={person.email} className="mb-6 text-[15px]">
@@ -81,7 +77,7 @@ export default function Footer() {
             </Link>
 
             <a
-              href="https://api.whatsapp.com/send?phone=919899332111&text=Hi%2C%20I%27d%20Like%20to%20Know%20More%20About%20The%20Lex%20Witness%209th%20Annual%20Banking%20%26%20Finance%20Legal%20Summit%202026"
+              href="https://api.whatsapp.com/send/?phone=919899332111&text=Hi,%20I%27d%20Like%20to%20Know%20More%20About%20The%20Lex%20Witness%2011th%20Annual%20Information%20Technology%20Legal%20Summit%202026&type=phone_number&app_absent=0"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="WhatsApp"
@@ -100,25 +96,66 @@ export default function Footer() {
 
         {/* Summit Showcase */}
         <div>
-          <h3 className="mb-4 text-lg font-bold text-[#C62027]">
-            <span className="text-[#008dd2]">Lex</span> Witness{" "}
-            <span className="text-[#008dd2]">Summits Showcase</span>
+          <h3 className="mb-4 text-lg font-bold text-[#00609C]">
+            Lex <span className="text-[#C62027]">Witness</span> Summits Showcase
           </h3>
 
-          {summitShowcase.map((summit, i) => (
+          {summitShowcase.slice(0, 3).map((summit, i) => (
             <div
               key={summit.title}
-              className={`text-[15px] ${i < summitShowcase.length - 1 ? "mb-5" : ""}`}
+              className={`text-[15px] ${i < 2 ? "mb-5" : ""}`}
             >
               <strong className="mb-1 block break-words font-bold text-[#f2f2f2]">
                 {summit.title}
               </strong>
 
-              <span className="block leading-relaxed">
+              <span className="block leading-relaxed italic">
                 {summit.description}
               </span>
 
-              <span className="block leading-relaxed">{summit.location}</span>
+              {summit.location && (
+                <div className="flex flex-col leading-relaxed">
+                  {summit.location.split(", ").map((edition, index) => (
+                    <span
+                      key={edition}
+                      className={
+                        index < 4 ? "font-bold text-[#f2f2f2]" : "font-normal"
+                      }
+                    >
+                      {edition}
+                    </span>
+                  ))}
+                </div>
+              )}
+
+              <span className="block leading-relaxed">
+                To access past editions, visit{" "}
+                <a
+                  href={summit.linkHref}
+                  className="text-[#C62027] hover:underline"
+                >
+                  {summit.linkLabel}
+                </a>
+              </span>
+            </div>
+          ))}
+        </div>
+
+        {/* Explore Further */}
+        <div className="mt-7">
+          {/* <h3 className="mb-4 text-lg font-bold text-[#C62027]">
+    EXPLORE FURTHER!
+  </h3> */}
+
+          {summitShowcase.slice(3).map((summit) => (
+            <div key={summit.title} className={`mb-2 text-[15px] mt-4`}>
+              <strong className="mb-1 block font-bold text-[#f2f2f2]">
+                {summit.title}
+              </strong>
+
+              <span className="block leading-relaxed italic">
+                {summit.description}
+              </span>
 
               <span className="block leading-relaxed">
                 To access past editions, visit{" "}
@@ -134,7 +171,7 @@ export default function Footer() {
         </div>
 
         {/* Explore */}
-        <div>
+        {/* <div>
           <h3 className="mb-4 text-lg font-bold text-[#C62027]">
             EXPLORE FURTHER!
           </h3>
@@ -164,7 +201,7 @@ export default function Footer() {
               </Link>
             ))}
           </div>
-        </div>
+        </div> */}
       </div>
 
       {/* Bottom Bar */}
@@ -177,16 +214,10 @@ export default function Footer() {
               Affairs
             </strong>
 
-            <div>
-              <span className="font-normal text-[#ddd]">
-                A Unit of SriGro Interactive Pvt Ltd. | Image Courtesy:{" "}
+            <div className="text-left">
+              <span className="font-normal text-left text-[#ddd] ml-3">
+                A Unit of SriGro Interactive Pvt Ltd.
               </span>
-              <a
-                href="https://pexels.com/"
-                className="text-[#777] hover:text-[#C62027]"
-              >
-                pexels.com
-              </a>
             </div>
           </div>
 
@@ -204,7 +235,7 @@ export default function Footer() {
           {/* Footer Links */}
           <div className="grid w-full grid-cols-2 justify-items-center gap-3 text-center lg:flex lg:flex-1 lg:justify-center lg:gap-[18px]">
             <Link
-              href="/about-witness"
+              href="/about-lex-witness"
               className="font-medium hover:text-[#C62027]"
             >
               About Lex Witness
@@ -224,7 +255,7 @@ export default function Footer() {
       <div className="fixed bottom-22 right-4 md:bottom-24 md:right-6 z-50 group">
         {/* Tooltip */}
         <a
-          href="https://api.whatsapp.com/send?phone=919899332111&text=Hi%2C%20I%27d%20Like%20to%20Know%20More%20About%20The%20Lex%20Witness%209th%20Annual%20Banking%20%26%20Finance%20Legal%20Summit%202026"
+          href="https://api.whatsapp.com/send/?phone=919899332111&text=Hi,%20I%27d%20Like%20to%20Know%20More%20About%20The%20Lex%20Witness%2011th%20Annual%20Information%20Technology%20Legal%20Summit%202026&type=phone_number&app_absent=0"
           target="_blank"
           rel="noopener noreferrer"
           className="font-roboto absolute right-16 top-1/2 -translate-y-1/2 bg-[#25D366] text-white text-[15px] font-normal leading-6 px-3 py- rounded-lg opacity-0 group-hover:opacity-100 group-hover:translate-x-0 translate-x-2 transition-all duration-200 whitespace-nowrap cursor-pointer"
@@ -234,7 +265,7 @@ export default function Footer() {
 
         {/* Button */}
         <a
-          href="https://api.whatsapp.com/send?phone=919899332111&text=Hi%2C%20I%27d%20Like%20to%20Know%20More%20About%20The%20Lex%20Witness%209th%20Annual%20Banking%20%26%20Finance%20Legal%20Summit%202026"
+          href="https://api.whatsapp.com/send/?phone=919899332111&text=Hi,%20I%27d%20Like%20to%20Know%20More%20About%20The%20Lex%20Witness%2011th%20Annual%20Information%20Technology%20Legal%20Summit%202026&type=phone_number&app_absent=0"
           target="_blank"
           rel="noopener noreferrer"
           className="
