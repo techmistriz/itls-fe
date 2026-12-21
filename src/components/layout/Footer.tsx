@@ -4,7 +4,7 @@ import { contactPeople, summitShowcase } from "@/src/data/footer.data";
 import Link from "next/link";
 
 const socialClass =
-  "flex size-8 shrink-0 items-center justify-center rounded border border-[#f4f4f4] text-[#00609C] transition-colors hover:border-[#C62027] hover:bg-[#C62027] hover:text-white";
+  "flex size-8 shrink-0 items-center justify-center rounded border border-[#f4f4f4] text-[#008DD2] transition-colors hover:border-[#C62027] hover:bg-[#C62027] hover:text-white";
 
 export default function Footer() {
   return (
@@ -13,7 +13,7 @@ export default function Footer() {
       <div className="mx-auto grid min-h-[523px] w-[1125px] max-w-[calc(100%-40px)] grid-cols-[250px_450px_400px] gap-5 pt-12 max-lg:w-[calc(100%-40px)] max-lg:grid-cols-1 max-lg:gap-10 max-lg:pt-10 max-sm:w-[calc(100%-30px)] max-sm:gap-9 max-sm:pt-9">
         {/* Contact */}
         <div>
-          <h3 className="mb-4 text-lg font-bold text-[#00609C]">CONTACT</h3>
+          <h3 className="mb-4 text-lg font-bold text-[#008DD2]">CONTACT</h3>
 
           {contactPeople.map((person) => (
             <div key={person.email} className="mb-6 text-[15px]">
@@ -96,7 +96,7 @@ export default function Footer() {
 
         {/* Summit Showcase */}
         <div>
-          <h3 className="mb-4 text-lg font-bold text-[#00609C]">
+          <h3 className="mb-4 text-lg font-bold text-[#008DD2]">
             Lex <span className="text-[#C62027]">Witness</span> Summits Showcase
           </h3>
 

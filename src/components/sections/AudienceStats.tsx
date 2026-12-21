@@ -42,7 +42,7 @@ export default function AudienceStats() {
       <div className="relative z-10 mx-auto flex min-h-[560px] w-full max-w-[1200px] flex-col items-center px-4 pb-[40px] pt-[38px] sm:min-h-[580px] sm:px-6 sm:pb-0 sm:pt-[46px]">
         {/* Subtitle */}
         <p className="text-center font-archivo text-[19px] font-semibold leading-tight text-[#C62027] sm:text-[32px]">
-          Explore More #ITLS2026
+          EXPLORE MORE #ITLS2026
         </p>
 
         {/* Heading */}
@@ -94,8 +94,8 @@ export default function AudienceStats() {
         >
           <GalleryIcon className="shrink-0 text-white transition-colors duration-300 group-hover:text-[#C62027]" />
 
-          <span className="text-[13px] font-medium uppercase sm:text-[14px]">
-            Sponsorship Opportunities
+          <span className="text-[13px] font-medium capitalize sm:text-[16px]">
+            Explore Sponsorship Opportunities
           </span>
         </Link>
       </div>
