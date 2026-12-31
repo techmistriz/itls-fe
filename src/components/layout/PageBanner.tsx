@@ -47,12 +47,12 @@ export function PageBanner({
               {crumb.href ? (
                 <a
                   href={crumb.href}
-                  className="text-[13px] text-[#555] hover:text-[#C62027]"
+                  className="text-[13px] text-[#555] hover:text-[#d52f39]"
                 >
                   {crumb.label}
                 </a>
               ) : (
-                <span className="text-[13px] font-medium text-[#C62027]">
+                <span className="text-[13px] font-medium text-[#d52f39]">
                   {crumb.label}
                 </span>
               )}

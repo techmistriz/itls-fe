@@ -68,7 +68,7 @@ export default function Speakers() {
 
       <div className="relative mx-auto max-w-[1170px] px-4 sm:px-6">
         <div className="text-center">
-          <p className="mb-[8px] text-[25px] font-semibold leading-tight text-[#C62027] sm:text-[32px]">
+          <p className="mb-[8px] text-[25px] font-semibold leading-tight text-[#d52f39] sm:text-[32px]">
             Confirmed Speakers
           </p>
 
@@ -76,7 +76,7 @@ export default function Speakers() {
             Meet Our Mighty Speakers
           </h2>
 
-          <div className="mx-auto mt-[17px] h-[3px] w-[96px] bg-[#C62027]" />
+          <div className="mx-auto mt-[17px] h-[3px] w-[96px] bg-[#d52f39]" />
         </div>
 
         <div className="mt-[60px]">
@@ -118,12 +118,12 @@ export default function Speakers() {
                         </div>
                       </div>
 
-                      <h3 className="mt-5 font-poppins text-[20px] font-semibold leading-[1.2] text-[#C62027]">
+                      <h3 className="mt-5 font-poppins text-[20px] font-semibold leading-[1.2] text-[#d52f39]">
                         {speaker.name}
                       </h3>
 
                       <p
-                        className="mt-[7px] max-w-[360px] text-[14px] font-semibold leading-[1.55] text-[#4b4b4b] sm:text-[15px] [&_span]:block [&_span]:text-[#C62027]"
+                        className="mt-[7px] max-w-[360px] text-[14px] font-semibold leading-[1.55] text-[#4b4b4b] sm:text-[15px] [&_span]:block [&_span]:text-[#d52f39]"
                         dangerouslySetInnerHTML={{
                           __html: speaker.designation,
                         }}
@@ -163,12 +163,12 @@ export default function Speakers() {
                         </div>
                       </div>
 
-                      <h3 className="mt-5 font-poppins text-[20px] font-semibold leading-[1.2] text-[#C62027]">
+                      <h3 className="mt-5 font-poppins text-[20px] font-semibold leading-[1.2] text-[#d52f39]">
                         {speaker.name}
                       </h3>
 
                       <p
-                        className="mt-[7px] max-w-[360px] text-[14px] font-medium leading-[1.55] text-[#4b4b4b] sm:text-[15px] [&_span]:block [&_span]:text-[#C62027]"
+                        className="mt-[7px] max-w-[360px] text-[14px] font-medium leading-[1.55] text-[#4b4b4b] sm:text-[15px] [&_span]:block [&_span]:text-[#d52f39]"
                         dangerouslySetInnerHTML={{
                           __html: speaker.designation,
                         }}

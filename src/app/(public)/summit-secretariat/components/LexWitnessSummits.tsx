@@ -36,7 +36,7 @@ export default function LexWitnessSummits() {
 
   return (
     <div className="w-full">
-      <h2 className="mb-[18px] font-archivo text-[24px] font-bold leading-[1.3] text-[#C62027] max-sm:text-[20px] max-sm:leading-[1.4]">
+      <h2 className="mb-[18px] font-archivo text-[24px] font-bold leading-[1.3] text-[#d52f39] max-sm:text-[20px] max-sm:leading-[1.4]">
         Meanwhile here’s a gist of The Lex Witness Summits so far;
       </h2>
 

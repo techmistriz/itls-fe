@@ -122,7 +122,7 @@ export default function GalleryBanner() {
                   key={`${image.src}-${index}`}
                   type="button"
                   onClick={() => openPopup(index)}
-                  className="group relative aspect-[1.55/1] w-full cursor-pointer overflow-hidden bg-gray-100 focus:outline-none focus:ring-2 focus:ring-[#C62027] focus:ring-offset-2"
+                  className="group relative aspect-[1.55/1] w-full cursor-pointer overflow-hidden bg-gray-100 focus:outline-none focus:ring-2 focus:ring-[#d52f39] focus:ring-offset-2"
                   aria-label={`Open ${image.alt}`}
                 >
                   <Image

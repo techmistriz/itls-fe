@@ -13,7 +13,7 @@ export default function SummitSecretariatSidebar() {
 
           <a
             href="https://www.grandmasters.in/speakers/tgmd-2020-summit-chair/"
-            className="text-[#222] hover:text-[#C62027]"
+            className="text-[#222] hover:text-[#d52f39]"
           >
             Read More...
           </a>
@@ -30,7 +30,7 @@ export default function SummitSecretariatSidebar() {
 
           <a
             href="https://www.grandmasters.in/speakers/tgmm-2020-summit-chair/"
-            className="text-[#222] hover:text-[#C62027]"
+            className="text-[#222] hover:text-[#d52f39]"
           >
             Read More...
           </a>
@@ -52,7 +52,7 @@ export default function SummitSecretariatSidebar() {
           <p>President & CEO, ACC</p>
           <a
             href="https://www.grandmasters.in/speakers/ms-veta-t-richardson/"
-            className="text-[#222] hover:text-[#C62027]"
+            className="text-[#222] hover:text-[#d52f39]"
           >
             Read More...
           </a>
@@ -70,7 +70,7 @@ export default function SummitSecretariatSidebar() {
 
           <a
             href="https://www.grandmasters.in/speakers/ms-manjaree-chowdhary/"
-            className="text-[#222] hover:text-[#C62027]"
+            className="text-[#222] hover:text-[#d52f39]"
           >
             Read More...
           </a>
@@ -88,7 +88,7 @@ export default function SummitSecretariatSidebar() {
 
           <a
             href="https://www.grandmasters.in/speakers/ms-debolina-partap/"
-            className="text-[#222] hover:text-[#C62027]"
+            className="text-[#222] hover:text-[#d52f39]"
           >
             Read More...
           </a>
@@ -106,7 +106,7 @@ export default function SummitSecretariatSidebar() {
 
           <a
             href="https://www.grandmasters.in/speakers/tgmb-2019-summit-chair/"
-            className="text-[#222] hover:text-[#C62027]"
+            className="text-[#222] hover:text-[#d52f39]"
           >
             Read More...
           </a>

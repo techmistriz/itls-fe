@@ -65,14 +65,14 @@ export default function Registration() {
               <RegistrationIcon className="text-[#ed1c24]" />
             </div> */}
 
-            <p className="mt-10 text-[20px] font-medium text-[#C62027] sm:text-[30px]">
+            <p className="mt-10 text-[20px] font-medium text-[#d52f39] sm:text-[30px]">
               It&apos;s a Race Against Time. Avail Best Possible Discounts Now.
             </p>
             <h2 className="text-[42px] font-extrabold leading-[1.15] tracking-[-1.5px] text-[#566a8f] sm:text-[42px]">
               Delegate Registrations
             </h2>
 
-            <div className="mx-auto mt-[18px] h-[3px] w-[100px] bg-[#C62027] sm:mt-[22px] sm:mb-[6px] sm:w-[120px]" />
+            <div className="mx-auto mt-[18px] h-[3px] w-[100px] bg-[#d52f39] sm:mt-[22px] sm:mb-[6px] sm:w-[120px]" />
           </div>
 
           <EarlyBirdInterest />

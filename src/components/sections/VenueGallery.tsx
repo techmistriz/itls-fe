@@ -105,7 +105,7 @@ export default function VenueGallery() {
                 />
 
                 <div className="absolute inset-0 flex items-center justify-center bg-[#162c58]/0 transition-all duration-300 group-hover:bg-[#162c58]/75">
-                  <span className="flex h-0 w-0 items-center justify-center rounded-full bg-[#C62027] text-white opacity-0 transition-all duration-300 group-hover:h-10 group-hover:w-10 group-hover:opacity-100 md:group-hover:h-12 md:group-hover:w-12">
+                  <span className="flex h-0 w-0 items-center justify-center rounded-full bg-[#d52f39] text-white opacity-0 transition-all duration-300 group-hover:h-10 group-hover:w-10 group-hover:opacity-100 md:group-hover:h-12 md:group-hover:w-12">
                     <svg
                       xmlns="http://www.w3.org/2000/svg"
                       viewBox="0 0 24 24"
@@ -210,7 +210,7 @@ export default function VenueGallery() {
             <button
               type="button"
               onClick={previous}
-              className="absolute left-0 z-30 flex h-11 w-11 items-center justify-center rounded-full bg-[#C62027] text-white shadow-lg transition hover:bg-[#df7014] md:-left-6 md:h-12 md:w-12"
+              className="absolute left-0 z-30 flex h-11 w-11 items-center justify-center rounded-full bg-[#d52f39] text-white shadow-lg transition hover:bg-[#df7014] md:-left-6 md:h-12 md:w-12"
               aria-label="Previous image"
             >
               <svg
@@ -245,7 +245,7 @@ export default function VenueGallery() {
             <button
               type="button"
               onClick={next}
-              className="absolute right-0 z-30 flex h-11 w-11 items-center justify-center rounded-full bg-[#C62027] text-white shadow-lg transition hover:bg-[#df7014] md:-right-6 md:h-12 md:w-12"
+              className="absolute right-0 z-30 flex h-11 w-11 items-center justify-center rounded-full bg-[#d52f39] text-white shadow-lg transition hover:bg-[#df7014] md:-right-6 md:h-12 md:w-12"
               aria-label="Next image"
             >
               <svg

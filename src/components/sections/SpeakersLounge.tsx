@@ -101,12 +101,12 @@ function LoungeIllustration() {
       <circle cx="210" cy="200" r="150" stroke="#e3e7ee" strokeWidth="2" />
       <path
         d="M110 88 A150 150 0 0 1 170 56"
-        stroke="#C62027"
+        stroke="#d52f39"
         strokeWidth="3"
         strokeLinecap="round"
       />
-      <circle cx="105" cy="94" r="9" fill="#C62027" />
-      <circle cx="210" cy="350" r="9" fill="#C62027" />
+      <circle cx="105" cy="94" r="9" fill="#d52f39" />
+      <circle cx="210" cy="350" r="9" fill="#d52f39" />
 
       {/* Blue bubble */}
       <path
@@ -235,10 +235,10 @@ export default function SpeakersLounge() {
 
           <div className="relative grid flex-1 content-center items-center gap-6 md:grid-cols-[minmax(0,1fr)_minmax(0,240px)] lg:grid-cols-[minmax(0,1fr)_minmax(0,240px)]">
             <div>
-              <p className="text-[18px] font-semibold leading-tight text-[#C62027] sm:text-[20px] font-poppins">
+              <p className="text-[18px] font-semibold leading-tight text-[#d52f39] sm:text-[20px] font-poppins">
                 Interested in Speaking?
               </p>
-              <div className="mt-[10px] h-[3px] w-[64px] bg-[#C62027]" />
+              <div className="mt-[10px] h-[3px] w-[64px] bg-[#d52f39]" />
 
               <h2 className="mt-5 text-[34px] font-extrabold leading-[1.12] text-[#566e99] sm:text-[40px] lg:text-[41px] font-poppins">
                 Join the
@@ -267,7 +267,7 @@ export default function SpeakersLounge() {
                 <span
                   className={`flex h-[50px] w-[50px] shrink-0 items-center justify-center rounded-full ${
                     tone === "orange"
-                      ? "bg-[#fdeee1] text-[#C62027]"
+                      ? "bg-[#fdeee1] text-[#d52f39]"
                       : "bg-[#e6ebf4] text-[#566e99]"
                   }`}
                 >
@@ -292,7 +292,7 @@ export default function SpeakersLounge() {
           <h3 className="text-[30px] font-extrabold leading-tight text-[#566e99] sm:text-[34px] font-poppins">
             I&apos;m Interested!
           </h3>
-          <div className="mt-[10px] h-[3px] w-[64px] bg-[#C62027]" />
+          <div className="mt-[10px] h-[3px] w-[64px] bg-[#d52f39]" />
 
           <form onSubmit={handleSubmit} className="mt-6 space-y-4">
             {FIELDS.map(({ name, type, label, placeholder, autoComplete }) => (
@@ -311,7 +311,7 @@ export default function SpeakersLounge() {
                     inputMode: "numeric" as const,
                     pattern: "[0-9+\\-\\s]{7,15}",
                   })}
-                  className="h-[50px] w-full rounded-[8px] border border-[#d6dbe3] bg-[#f6f8fb] px-4 text-[15px] text-[#1e293b] outline-none transition-colors placeholder:text-[#9aa4b5] focus:border-[#C62027] focus:bg-white disabled:opacity-60"
+                  className="h-[50px] w-full rounded-[8px] border border-[#d6dbe3] bg-[#f6f8fb] px-4 text-[15px] text-[#1e293b] outline-none transition-colors placeholder:text-[#9aa4b5] focus:border-[#d52f39] focus:bg-white disabled:opacity-60"
                 />
               </label>
             ))}
@@ -323,11 +323,11 @@ export default function SpeakersLounge() {
             <button
               type="submit"
               disabled={isSubmitting}
-              className="flex h-[56px] w-full cursor-pointer items-center justify-center gap-2 rounded-[12px] bg-[#C62027] text-[18px] font-bold text-white shadow-[0_10px_22px_-10px_rgba(245,130,22,0.8)] transition-all duration-300 hover:brightness-105 disabled:cursor-not-allowed disabled:opacity-60 font-poppins"
+              className="flex h-[56px] w-full cursor-pointer items-center justify-center gap-2 rounded-[12px] bg-[#d52f39] text-[18px] font-bold text-white shadow-[0_10px_22px_-10px_rgba(245,130,22,0.8)] transition-all duration-300 hover:brightness-105 disabled:cursor-not-allowed disabled:opacity-60 font-poppins"
             >
               {isSubmitting ? "Submitting..." : "Submit Interest"}
               {!isSubmitting && (
-                <span className="flex h-[22px] w-[22px] items-center justify-center rounded-full bg-white text-[#C62027]">
+                <span className="flex h-[22px] w-[22px] items-center justify-center rounded-full bg-white text-[#d52f39]">
                   <ArrowRight aria-hidden className="h-4 w-4" strokeWidth={3} />
                 </span>
               )}

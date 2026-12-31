@@ -25,7 +25,7 @@ export default function AudienceStats() {
 
       {/* Left Dots */}
       <div className="absolute left-[5%] top-[50%] hidden flex-col gap-10 animate-dots-float lg:left-[8%] lg:flex">
-        <span className="h-[6px] w-[6px] rounded-full bg-[#C62027]" />
+        <span className="h-[6px] w-[6px] rounded-full bg-[#d52f39]" />
         <span className="ml-[-30px] h-[6px] w-[6px] rounded-full bg-[#3bcab5]" />
         <span className="ml-[-1px] h-[6px] w-[6px] rounded-full bg-[#2196e8]" />
         <span className="ml-[-30px] h-[6px] w-[6px] rounded-full bg-[#162e69]" />
@@ -33,7 +33,7 @@ export default function AudienceStats() {
 
       {/* Right Dots */}
       <div className="absolute right-[5%] top-[50%] hidden flex-col gap-10 animate-dots-float lg:right-[8%] lg:flex">
-        <span className="h-[6px] w-[6px] rounded-full bg-[#C62027]" />
+        <span className="h-[6px] w-[6px] rounded-full bg-[#d52f39]" />
         <span className="ml-[-30px] h-[6px] w-[6px] rounded-full bg-[#3bcab5]" />
         <span className="ml-[-1px] h-[6px] w-[6px] rounded-full bg-[#2196e8]" />
         <span className="ml-[-30px] h-[6px] w-[6px] rounded-full bg-[#162e69]" />
@@ -41,7 +41,7 @@ export default function AudienceStats() {
 
       <div className="relative z-10 mx-auto flex min-h-[560px] w-full max-w-[1200px] flex-col items-center px-4 pb-[40px] pt-[38px] sm:min-h-[580px] sm:px-6 sm:pb-0 sm:pt-[46px]">
         {/* Subtitle */}
-        <p className="text-center font-archivo text-[19px] font-semibold leading-tight text-[#C62027] sm:text-[32px]">
+        <p className="text-center font-archivo text-[19px] font-semibold leading-tight text-[#d52f39] sm:text-[32px]">
           EXPLORE MORE #ITLS2026
         </p>
 
@@ -55,7 +55,7 @@ export default function AudienceStats() {
         </h2>
 
         {/* Divider */}
-        <div className="mt-[15px] h-[3px] w-[90px] bg-[#C62027] sm:mt-[22px] sm:w-[120px]" />
+        <div className="mt-[15px] h-[3px] w-[90px] bg-[#d52f39] sm:mt-[22px] sm:w-[120px]" />
 
         {/* Stats */}
         <div
@@ -90,9 +90,9 @@ export default function AudienceStats() {
         {/* Button */}
         <Link
           href="/contact"
-          className="group mt-10 inline-flex h-[54px] w-full max-w-[300px] items-center justify-center gap-2 rounded-[6px] border-2 border-[#C62027] bg-[#C62027] px-5 font-archivo text-[14px] font-bold text-white transition-all duration-300 hover:border-[#C62027] hover:bg-transparent hover:text-[#C62027] hover:shadow-lg sm:mt-15 sm:h-[64px] sm:w-auto sm:max-w-none sm:px-[27px] sm:text-[15px]"
+          className="group mt-10 inline-flex h-[54px] w-full max-w-[300px] items-center justify-center gap-2 rounded-[6px] border-2 border-[#d52f39] bg-[#d52f39] px-5 font-archivo text-[14px] font-bold text-white transition-all duration-300 hover:border-[#d52f39] hover:bg-transparent hover:text-[#d52f39] hover:shadow-lg sm:mt-15 sm:h-[64px] sm:w-auto sm:max-w-none sm:px-[27px] sm:text-[15px]"
         >
-          <GalleryIcon className="shrink-0 text-white transition-colors duration-300 group-hover:text-[#C62027]" />
+          <GalleryIcon className="shrink-0 text-white transition-colors duration-300 group-hover:text-[#d52f39]" />
 
           <span className="text-[13px] font-medium capitalize sm:text-[16px]">
             Explore Sponsorship Opportunities

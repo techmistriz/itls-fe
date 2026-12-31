@@ -7,7 +7,7 @@ import Link from "next/link";
 const ABOUT_IMAGE = "/itsummit-section-2.jpg";
 
 const buttonClass =
-  "group inline-flex h-[68px] items-center justify-center gap-2 rounded-[6px] border-2 border-[#C62027] bg-[#C62027] px-[28px] font-archivo text-[16px] font-bold uppercase text-white transition-all duration-300 hover:bg-transparent hover:text-[#C62027] hover:shadow-lg max-md:h-[56px] max-md:px-5 max-md:text-[14px] max-sm:w-full max-sm:max-w-[240px] max-sm:h-[52px] max-sm:px-4 max-sm:text-[13px]";
+  "group inline-flex h-[68px] items-center justify-center gap-2 rounded-[6px] border-2 border-[#d52f39] bg-[#d52f39] px-[28px] font-archivo text-[16px] font-bold uppercase text-white transition-all duration-300 hover:bg-transparent hover:text-[#d52f39] hover:shadow-lg max-md:h-[56px] max-md:px-5 max-md:text-[14px] max-sm:w-full max-sm:max-w-[240px] max-sm:h-[52px] max-sm:px-4 max-sm:text-[13px]";
 
 export default function AboutSummit() {
   return (
@@ -52,7 +52,7 @@ export default function AboutSummit() {
                 A Summit Designed for the New Legal Reality
               </h2>
 
-              <span className="mt-4 block h-[3px] w-[135px] bg-[#C62027] max-sm:mt-3 max-sm:w-[100px]" />
+              <span className="mt-4 block h-[3px] w-[135px] bg-[#d52f39] max-sm:mt-3 max-sm:w-[100px]" />
 
               <p className="mt-5 font-archivo text-[17px] leading-[1.55] text-[#333] max-md:mt-4 max-md:text-[16px] max-sm:mt-4 max-sm:text-[14px] max-sm:leading-[1.65]">
                 As technology businesses evolve into complex, globally
