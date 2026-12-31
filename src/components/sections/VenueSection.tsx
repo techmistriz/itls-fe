@@ -62,7 +62,7 @@ export default function VenueSection() {
       <div className="relative mx-auto w-full max-w-[1170px] px-5 sm:px-6 lg:px-5">
         <div className="grid grid-cols-1 gap-8 sm:gap-10 lg:grid-cols-[370px_minmax(0,1fr)] lg:gap-[25px]">
           <div className="flex flex-col items-start text-left lg:pt-2">
-            <p className="mb-1 text-[18px] font-semibold leading-tight text-[#C62027] sm:text-[27px] lg:text-[32px]">
+            <p className="mb-1 text-[18px] font-semibold leading-tight text-[#d52f39] sm:text-[27px] lg:text-[32px]">
               Been there?
             </p>
 
@@ -72,11 +72,11 @@ export default function VenueSection() {
 
             <div className="mt-7 w-full max-w-[430px] sm:mt-8">
               <div className="flex items-start text-left">
-                <span className="mr-2 mt-[1px] shrink-0 text-[20px] font-bold leading-none text-[#C62027]">
+                <span className="mr-2 mt-[1px] shrink-0 text-[20px] font-bold leading-none text-[#d52f39]">
                   •
                 </span>
                 <div className="min-w-0">
-                  <h3 className="text-[23px] font-semibold leading-6 text-[#C62027] sm:text-[23px]">
+                  <h3 className="text-[23px] font-semibold leading-6 text-[#d52f39] sm:text-[23px]">
                     Venue
                   </h3>
                   <p className="mt-1 text-[16px] font-normal leading-5 text-[#555] sm:text-[16px]">
@@ -86,11 +86,11 @@ export default function VenueSection() {
               </div>
 
               <div className="mt-5 flex items-start text-left">
-                <span className="mr-2 mt-[1px] shrink-0 text-[20px] font-bold leading-none text-[#C62027]">
+                <span className="mr-2 mt-[1px] shrink-0 text-[20px] font-bold leading-none text-[#d52f39]">
                   •
                 </span>
                 <div className="min-w-0">
-                  <h3 className="text-[23px] font-semibold leading-6 text-[#C62027] sm:text-[23px]">
+                  <h3 className="text-[23px] font-semibold leading-6 text-[#d52f39] sm:text-[23px]">
                     Address
                   </h3>
                   <p className="mt-1 break-words text-[15px] font-normal leading-5 text-[#555] sm:text-[16px]">
@@ -104,9 +104,9 @@ export default function VenueSection() {
               href={venueInfo.directionsUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="group mt-15 inline-flex h-[64px] items-center justify-center gap-2 rounded border-2 border-[#C62027] bg-[#C62027] px-[27px] text-[14px] font-medium uppercase text-white font-archivo transition-all duration-300 hover:bg-[#fff] hover:text-[#C62027] hover:border-[#C62027] hover:shadow-lg max-md:mt-6 max-md:h-[48px] max-md:w-auto max-md:px-6 max-md:text-[13px]"
+              className="group mt-15 inline-flex h-[64px] items-center justify-center gap-2 rounded border-2 border-[#d52f39] bg-[#d52f39] px-[27px] text-[14px] font-medium uppercase text-white font-archivo transition-all duration-300 hover:bg-[#fff] hover:text-[#d52f39] hover:border-[#d52f39] hover:shadow-lg max-md:mt-6 max-md:h-[48px] max-md:w-auto max-md:px-6 max-md:text-[13px]"
             >
-              <GalleryIcon className="shrink-0 text-white transition-colors duration-300 group-hover:text-[#C62027]" />
+              <GalleryIcon className="shrink-0 text-white transition-colors duration-300 group-hover:text-[#d52f39]" />
               <span>Get Directions</span>
             </a>
           </div>

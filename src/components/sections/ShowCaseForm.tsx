@@ -16,7 +16,7 @@ const SHOWCASE_EVENT_TYPE_ID = APP_EVENT_TYPE;
 const FORM_TYPE = FORM_TYPES.SHOWCASE;
 
 const INPUT_CLASS =
-  "h-[54px] w-full rounded-[8px] border border-[#d6dbe3] bg-white px-5 text-[16px] text-[#1e293b] outline-none transition-colors placeholder:text-[#6b7280] focus:border-[#C62027] disabled:opacity-60 font-poppins";
+  "h-[54px] w-full rounded-[8px] border border-[#d6dbe3] bg-white px-5 text-[16px] text-[#1e293b] outline-none transition-colors placeholder:text-[#6b7280] focus:border-[#d52f39] disabled:opacity-60 font-poppins";
 
 export default function ShowCaseForm() {
   const { executeRecaptcha } = useGoogleReCaptcha();
@@ -102,13 +102,13 @@ export default function ShowCaseForm() {
         {/* Pitch */}
         <div>
           <div className="flex items-center gap-4">
-            <p className="text-[22px] font-semibold leading-tight text-[#C62027] sm:text-[30px] font-poppins">
+            <p className="text-[22px] font-semibold leading-tight text-[#d52f39] sm:text-[30px] font-poppins">
               Showcase Yourself
             </p>
-            <span className="h-[2px] w-[90px] bg-[#C62027] sm:w-[150px]" />
+            <span className="h-[2px] w-[90px] bg-[#d52f39] sm:w-[150px]" />
           </div>
 
-          <h2 className="mt-5 border-l-[5px] border-[#C62027] pl-5 text-[36px] font-extrabold uppercase leading-[1.06] tracking-[-0.01em] text-white sm:-ml-[25px] sm:text-[52px] lg:text-[68px] font-poppins">
+          <h2 className="mt-5 border-l-[5px] border-[#d52f39] pl-5 text-[36px] font-extrabold uppercase leading-[1.06] tracking-[-0.01em] text-white sm:-ml-[25px] sm:text-[52px] lg:text-[68px] font-poppins">
             Your Brand.
             <br />
             Your Stage.
@@ -131,7 +131,7 @@ export default function ShowCaseForm() {
           <h3 className="text-[32px] font-extrabold leading-tight text-[#008dd2] sm:text-[38px] font-poppins">
             I&rsquo;m Interested!
           </h3>
-          <div className="mt-[10px] h-[3px] w-[60px] bg-[#C62027]" />
+          <div className="mt-[10px] h-[3px] w-[60px] bg-[#d52f39]" />
 
           <form
             onSubmit={handleSubmit(onSubmit)}
@@ -198,7 +198,7 @@ export default function ShowCaseForm() {
             <button
               type="submit"
               disabled={isSubmitting}
-              className="!mt-7 flex h-[60px] w-full cursor-pointer items-center justify-center rounded-[10px] bg-[#c62027] text-[20px] font-bold text-white shadow-[0_10px_22px_-10px_rgba(242,107,15,0.8)] transition-all duration-300 hover:brightness-105 disabled:cursor-not-allowed disabled:opacity-60 font-poppins"
+              className="!mt-7 flex h-[60px] w-full cursor-pointer items-center justify-center rounded-[10px] bg-[#d52f39] text-[20px] font-bold text-white shadow-[0_10px_22px_-10px_rgba(242,107,15,0.8)] transition-all duration-300 hover:brightness-105 disabled:cursor-not-allowed disabled:opacity-60 font-poppins"
             >
               {isSubmitting ? "Submitting..." : "Submit Interest"}
             </button>

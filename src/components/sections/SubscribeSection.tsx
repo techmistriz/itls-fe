@@ -184,7 +184,7 @@ export default function SubscribeSection() {
           <button
             type="submit"
             disabled={isSubmitting}
-            className="mt-2 inline-flex h-[60px] w-[210px] cursor-pointer items-center justify-center rounded-[6px] border-2 border-[#C62027] bg-[#C62027] font-archivo text-[20px] font-semibold text-white transition-all duration-300 hover:bg-white hover:text-[#C62027] hover:shadow-lg disabled:cursor-not-allowed disabled:opacity-60 max-md:mt-5 max-md:h-[50px] max-md:w-[180px] max-md:text-[16px]"
+            className="mt-2 inline-flex h-[60px] w-[210px] cursor-pointer items-center justify-center rounded-[6px] border-2 border-[#d52f39] bg-[#d52f39] font-archivo text-[20px] font-semibold text-white transition-all duration-300 hover:bg-white hover:text-[#d52f39] hover:shadow-lg disabled:cursor-not-allowed disabled:opacity-60 max-md:mt-5 max-md:h-[50px] max-md:w-[180px] max-md:text-[16px]"
           >
             {isSubmitting ? "SUBMITTING..." : "SUBMIT"}
           </button>

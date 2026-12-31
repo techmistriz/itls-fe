@@ -120,7 +120,7 @@ export default function Header() {
           <Link
             href={actionButton.href}
             onClick={(event) => handleNavigationClick(event, actionButton.href)}
-            className="group ml-4 hidden h-[64px] shrink-0 items-center justify-center gap-2 rounded-[6px] border border-transparent bg-[#008dd2]  px-5 text-[14px] font-medium text-white transition-all duration-300 hover:border-[#C62027] hover:bg-transparent hover:text-[#d52f39] xl:ml-5 xl:px-6 xl:text-[14px] lg:flex"
+            className="group ml-4 hidden h-[64px] shrink-0 items-center justify-center gap-2 rounded-[6px] border border-transparent bg-[#008dd2]  px-5 text-[14px] font-medium text-white transition-all duration-300 hover:border-[#d52f39] hover:bg-transparent hover:text-[#d52f39] xl:ml-5 xl:px-6 xl:text-[14px] lg:flex"
           >
             <GalleryIcon className="shrink-0 text-white transition-colors duration-300 group-hover:text-[#c9060a]" />
             <span>{actionButton.label}</span>
@@ -132,11 +132,11 @@ export default function Header() {
             aria-label={isMenuOpen ? "Close menu" : "Open menu"}
             aria-expanded={isMenuOpen}
             onClick={() => setIsMenuOpen((prev) => !prev)}
-            className="relative z-[10001] flex h-[48px] w-[48px] shrink-0 cursor-pointer touch-manipulation flex-col items-center justify-center gap-[5px] rounded-[6px] border border-[#C62027] bg-white p-0 lg:hidden"
+            className="relative z-[10001] flex h-[48px] w-[48px] shrink-0 cursor-pointer touch-manipulation flex-col items-center justify-center gap-[5px] rounded-[6px] border border-[#d52f39] bg-white p-0 lg:hidden"
           >
-            <span className="block h-[3px] w-[26px] rounded-full bg-[#C62027]" />
-            <span className="block h-[3px] w-[26px] rounded-full bg-[#C62027]" />
-            <span className="block h-[3px] w-[26px] rounded-full bg-[#C62027]" />
+            <span className="block h-[3px] w-[26px] rounded-full bg-[#d52f39]" />
+            <span className="block h-[3px] w-[26px] rounded-full bg-[#d52f39]" />
+            <span className="block h-[3px] w-[26px] rounded-full bg-[#d52f39]" />
           </button>
         </div>
       </header>
@@ -175,7 +175,7 @@ export default function Header() {
             type="button"
             aria-label="Close menu"
             onClick={closeMenu}
-            className="flex h-[42px] w-[42px] items-center justify-center rounded-[6px] border border-[#C62027] text-[#C62027]"
+            className="flex h-[42px] w-[42px] items-center justify-center rounded-[6px] border border-[#d52f39] text-[#d52f39]"
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -216,7 +216,7 @@ export default function Header() {
                     strokeWidth="2"
                     strokeLinecap="round"
                     strokeLinejoin="round"
-                    className="shrink-0 text-[#C62027]"
+                    className="shrink-0 text-[#d52f39]"
                   >
                     <path d="m9 18 6-6-6-6" />
                   </svg>
@@ -229,7 +229,7 @@ export default function Header() {
           <Link
             href={actionButton.href}
             onClick={(event) => handleNavigationClick(event, actionButton.href)}
-            className="mx-auto mt-5 flex h-[58px] w-[75%] items-center justify-center gap-2 rounded-[6px] bg-[#c9060a] px-4 text-[14px] font-semibold text-white transition-all duration-300 hover:bg-[#C62027] sm:text-[15px]"
+            className="mx-auto mt-5 flex h-[58px] w-[75%] items-center justify-center gap-2 rounded-[6px] bg-[#c9060a] px-4 text-[14px] font-semibold text-white transition-all duration-300 hover:bg-[#d52f39] sm:text-[15px]"
           >
             <GalleryIcon className="shrink-0 text-white" />
             <span>{actionButton.label}</span>

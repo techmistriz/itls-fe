@@ -29,10 +29,10 @@ export default function SpecialDiscounts() {
 
           <p className="mt-2 text-[18px] font-medium text-[#222] sm:text-[22px]">
             Limited Period{" "}
-            <span className="text-[#C62027]">Discounts &amp; Offers</span>
+            <span className="text-[#d52f39]">Discounts &amp; Offers</span>
           </p>
 
-          <div className="mx-auto mt-[18px] h-[3px] w-[100px] bg-[#C62027] sm:mt-[22px] sm:w-[120px]" />
+          <div className="mx-auto mt-[18px] h-[3px] w-[100px] bg-[#d52f39] sm:mt-[22px] sm:w-[120px]" />
 
           <ul className="mt-8 space-y-3">
             {discounts.map((text, index) => (

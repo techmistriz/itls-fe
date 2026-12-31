@@ -72,7 +72,7 @@ export default function Sponsors() {
 
       <div className="relative z-10 mx-auto max-w-[1200px] px-5">
         <div className="text-center">
-          <p className="mb-[8px] text-[18px] font-semibold leading-tight text-[#C62027] sm:text-[32px]">
+          <p className="mb-[8px] text-[18px] font-semibold leading-tight text-[#d52f39] sm:text-[32px]">
             We’re Grateful & Proud
           </p>
 
@@ -80,7 +80,7 @@ export default function Sponsors() {
             ITLS 2026 Sponsors
           </h2>
 
-          <div className="mx-auto mt-[17px] h-[3px] w-[95px] bg-[#C62027]" />
+          <div className="mx-auto mt-[17px] h-[3px] w-[95px] bg-[#d52f39]" />
         </div>
 
         {loading && <SponsorsSkeleton />}

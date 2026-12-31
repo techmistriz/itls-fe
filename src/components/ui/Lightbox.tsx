@@ -35,7 +35,7 @@ export function Lightbox({
           type="button"
           onClick={onClose}
           aria-label="Close gallery"
-          className="absolute right-1 top-1 z-30 flex h-9 w-9 items-center justify-center rounded-full bg-white text-[24px] font-light leading-none text-[#222] shadow-lg transition hover:bg-[#C62027] hover:text-white sm:-right-2 sm:-top-2 sm:h-10 sm:w-10"
+          className="absolute right-1 top-1 z-30 flex h-9 w-9 items-center justify-center rounded-full bg-white text-[24px] font-light leading-none text-[#222] shadow-lg transition hover:bg-[#d52f39] hover:text-white sm:-right-2 sm:-top-2 sm:h-10 sm:w-10"
         >
           ×
         </button>
@@ -47,7 +47,7 @@ export function Lightbox({
             onPrevious();
           }}
           aria-label="Previous image"
-          className="absolute left-1 top-1/2 z-30 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-[#C62027] text-white shadow-lg transition hover:bg-[#df7014] sm:left-2 sm:h-12 sm:w-12 md:-left-6"
+          className="absolute left-1 top-1/2 z-30 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-[#d52f39] text-white shadow-lg transition hover:bg-[#df7014] sm:left-2 sm:h-12 sm:w-12 md:-left-6"
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -80,7 +80,7 @@ export function Lightbox({
             onNext();
           }}
           aria-label="Next image"
-          className="absolute right-1 top-1/2 z-30 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-[#C62027] text-white shadow-lg transition hover:bg-[#df7014] sm:right-2 sm:h-12 sm:w-12 md:-right-6"
+          className="absolute right-1 top-1/2 z-30 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-[#d52f39] text-white shadow-lg transition hover:bg-[#df7014] sm:right-2 sm:h-12 sm:w-12 md:-right-6"
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"

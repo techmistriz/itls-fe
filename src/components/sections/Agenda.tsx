@@ -79,7 +79,7 @@ export default function Agenda() {
       <div className="relative mx-auto w-full max-w-[1190px] px-4 sm:px-6 lg:px-5">
         {/* Heading */}
         <div className="mb-[28px] text-center sm:mb-[45px]">
-          <p className="mb-2 font-archivo text-[19px] font-semibold leading-tight text-[#C62027] sm:mb-3 sm:text-[32px]">
+          <p className="mb-2 font-archivo text-[19px] font-semibold leading-tight text-[#d52f39] sm:mb-3 sm:text-[32px]">
             {agendaContent.subtitle}
           </p>
 
@@ -89,7 +89,7 @@ export default function Agenda() {
             {agendaContent.titleSecondLine}
           </h2>
 
-          <div className="mx-auto mt-[15px] h-[3px] w-[90px] bg-[#C62027] sm:mt-[22px] sm:w-[120px]" />
+          <div className="mx-auto mt-[15px] h-[3px] w-[90px] bg-[#d52f39] sm:mt-[22px] sm:w-[120px]" />
         </div>
 
         <div className="relative w-full">
@@ -124,14 +124,14 @@ export default function Agenda() {
                     className="group flex w-full cursor-pointer items-start gap-2.5 px-3 py-[15px] text-left transition-colors duration-200 hover:bg-gray-100 sm:gap-6 sm:px-8 sm:py-[19px] lg:gap-10 lg:px-10"
                   >
                     {/* Time */}
-                    <span className="w-[68px] shrink-0 pt-0.5 font-poppins text-[12px] font-semibold leading-[1.4] text-[#333] sm:w-[125px] sm:text-[20px] lg:w-[165px] lg:text-[23px]">
+                    <span className="w-[68px] shrink-0 pt-0.5 font-poppins text-[12px] font-semibold leading-[1.4] text-[#041A57] sm:w-[125px] sm:text-[20px] lg:w-[165px] lg:text-[23px]">
                       {item.agenda_time}
                     </span>
 
                     {/* Title + Short Description */}
                     <div className="min-w-0 flex-1 pr-0.5 sm:pr-3">
                       <h3
-                        className="block font-poppins text-[13px] font-semibold leading-[1.4] text-[#008dd2] sm:text-[18px] lg:text-[23px] [&_span]:text-[#C62027]"
+                        className="block font-poppins text-[13px] font-semibold leading-[1.4] text-[#008dd2] sm:text-[18px] lg:text-[23px] [&_span]:text-[#d52f39] [&_div]:text-[#041A57] [&_div]:inline"
                         dangerouslySetInnerHTML={{
                           __html: item.agenda_title,
                         }}
@@ -148,7 +148,7 @@ export default function Agenda() {
                     {hasExpandableContent && (
                       <span
                         className={`mt-0.5 flex h-[26px] w-[26px] shrink-0 items-center justify-center rounded-full font-poppins text-[20px] font-light leading-none text-white transition-colors duration-200 sm:h-[31px] sm:w-[31px] sm:text-[25px] ${
-                          isOpen ? "bg-[#C62027]" : "bg-[#008dd2]"
+                          isOpen ? "bg-[#d52f39]" : "bg-[#008dd2]"
                         }`}
                       >
                         {isOpen ? "−" : "+"}
@@ -192,7 +192,7 @@ export default function Agenda() {
                                     </h4>
 
                                     <p
-                                      className="mt-1.5 font-archivo text-[10px] font-normal leading-[1.45] text-[#333] sm:mt-2 sm:text-[12px] lg:text-[13px] lg:leading-[1.6] [&_span]:block [&_span]:font-semibold [&_span]:text-[#C62027]"
+                                      className="mt-1.5 font-archivo text-[10px] font-normal leading-[1.45] text-[#333] sm:mt-2 sm:text-[12px] lg:text-[13px] lg:leading-[1.6] [&_span]:block [&_span]:font-semibold [&_span]:text-[#d52f39]"
                                       dangerouslySetInnerHTML={{
                                         __html: speaker.designation,
                                       }}

@@ -27,7 +27,7 @@ export default function SiteLoader() {
 
   return (
     <div className="fixed inset-0 z-[99999] flex items-center justify-center bg-white/40">
-      <div className="h-8 w-8 animate-spin rounded-full border-[2px] border-gray-200 border-t-[#C62027]" />
+      <div className="h-8 w-8 animate-spin rounded-full border-[2px] border-gray-200 border-t-[#d52f39]" />
     </div>
   );
 }

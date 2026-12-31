@@ -27,7 +27,7 @@ const DEFAULT_VALUES: ContactFormData = {
 };
 
 const inputClass =
-  "h-[50px] w-full border border-[#dedede] bg-[#f8f8f8] px-[12px] text-[16px] text-[#555] outline-none placeholder:text-[#777] focus:border-[#C62027] max-sm:h-[48px] max-sm:text-[15px]";
+  "h-[50px] w-full border border-[#dedede] bg-[#f8f8f8] px-[12px] text-[16px] text-[#555] outline-none placeholder:text-[#777] focus:border-[#d52f39] max-sm:h-[48px] max-sm:text-[15px]";
 
 export default function ContactUs() {
   const { executeRecaptcha } = useGoogleReCaptcha();
@@ -107,13 +107,13 @@ export default function ContactUs() {
           }}
         />
 
-        <span className="absolute left-[15%] top-[100px] z-[2] hidden h-[4px] w-[4px] rounded-full bg-[#C62027] sm:left-[28%] sm:block" />
+        <span className="absolute left-[15%] top-[100px] z-[2] hidden h-[4px] w-[4px] rounded-full bg-[#d52f39] sm:left-[28%] sm:block" />
 
-        <span className="absolute right-[10%] top-[57%] z-[2] hidden text-[18px] font-bold text-[#C62027] sm:right-[22%] sm:block sm:text-[20px]">
+        <span className="absolute right-[10%] top-[57%] z-[2] hidden text-[18px] font-bold text-[#d52f39] sm:right-[22%] sm:block sm:text-[20px]">
           ▪
         </span>
 
-        <span className="absolute bottom-[30px] left-[10%] z-[2] hidden text-[20px] font-bold text-[#C62027] sm:bottom-[38px] sm:left-[20%] sm:block sm:text-[22px]">
+        <span className="absolute bottom-[30px] left-[10%] z-[2] hidden text-[20px] font-bold text-[#d52f39] sm:bottom-[38px] sm:left-[20%] sm:block sm:text-[22px]">
           ×
         </span>
 
@@ -131,7 +131,7 @@ export default function ContactUs() {
             </h2>
 
             <div className="relative z-[2]">
-              <p className="mb-[5px] text-[30px] font-bold leading-none text-[#C62027] sm:text-[32px] max-sm:text-[25px]">
+              <p className="mb-[5px] text-[30px] font-bold leading-none text-[#d52f39] sm:text-[32px] max-sm:text-[25px]">
                 # Have Questions?
               </p>
 
@@ -145,7 +145,7 @@ export default function ContactUs() {
             {/* Left side Form Card */}
             <div className="w-full rounded-sm  bg-white px-5 py-6 shadow-[0_5px_25px_rgba(0,0,0,0.05)] sm:px-[40px] sm:py-[40px] lg:w-[65%] max-sm:px-[16px] max-sm:py-[22px]">
               <h3 className="mb-[20px] text-[28px] font-bold leading-[1.2] text-[#111] max-sm:text-[24px] max-sm:leading-[1.3]">
-                Your <span className="text-[#C62027]">Witness</span> Please!
+                Your <span className="text-[#d52f39]">Witness</span> Please!
               </h3>
 
               <form className="w-full" onSubmit={handleSubmit(onSubmit)}>
@@ -191,7 +191,7 @@ export default function ContactUs() {
 
                 <textarea
                   placeholder="Please place your query here"
-                  className="mb-[20px] h-[150px] w-full resize-none border border-[#dedede] bg-[#f8f8f8] px-[12px] py-[10px] text-[16px] text-[#555] outline-none placeholder:text-[#777] focus:border-[#C62027] max-sm:h-[120px] max-sm:text-[15px]"
+                  className="mb-[20px] h-[150px] w-full resize-none border border-[#dedede] bg-[#f8f8f8] px-[12px] py-[10px] text-[16px] text-[#555] outline-none placeholder:text-[#777] focus:border-[#d52f39] max-sm:h-[120px] max-sm:text-[15px]"
                   {...register("message", {
                     required: "Message is required",
                   })}
@@ -213,7 +213,7 @@ export default function ContactUs() {
                   <button
                     type="submit"
                     disabled={loading}
-                    className="h-[50px] w-[200px] rounded-[3px] bg-[#C62027] text-[16px] font-bold text-white transition-all duration-300 hover:bg-[#d96d0d] disabled:cursor-not-allowed disabled:opacity-60 max-sm:h-[48px] max-sm:w-full max-sm:max-w-[200px] max-sm:text-[15px]"
+                    className="h-[50px] w-[200px] rounded-[3px] bg-[#d52f39] text-[16px] font-bold text-white transition-all duration-300 hover:bg-[#d96d0d] disabled:cursor-not-allowed disabled:opacity-60 max-sm:h-[48px] max-sm:w-full max-sm:max-w-[200px] max-sm:text-[15px]"
                   >
                     {loading ? "Submitting..." : "Submit"}
                   </button>
